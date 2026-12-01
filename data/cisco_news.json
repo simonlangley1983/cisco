@@ -1,71 +1,44 @@
 {
-  "generated_utc": "2026-11-30T04:10:50.244716Z",
+  "generated_utc": "2026-12-01T11:44:38.012339Z",
   "symbol": "CSCO",
   "company": "Cisco",
-  "article_count": 7,
+  "article_count": 4,
   "articles": [
     {
-      "title": "Cisco Systems (CSCO) Expands AI Security Push With Two New Enterprise Tie Ups",
-      "summary": "Cisco Systems (NasdaqGS: CSCO) is working with DXC Technology to integrate Cisco AgenticOps into the DXC OASIS platform for enterprise IT automation. The firm is also partnering with Qumulo on a joint ransomware defense solution that combines Cisco Hypershield with N9300 Smart Switches. Both collaborations focus on AI driven automation and security for large IT environments, adding fresh detail to Cisco's broader AI push. The DXC AgenticOps integration and Qumulo ransomware defense tie ups...",
+      "title": "Cisco launches Splunk SecOps security operations solution on AWS",
+      "summary": "The security solution aims to support threat detection, investigation and response within AWS environments.",
+      "publisher": "Verdict",
+      "published_utc": "2026-12-01T11:12:19Z",
+      "url": "https://www.verdict.co.uk/cisco-launches-splunk-secops-aws/",
+      "yahoo_url": "https://finance.yahoo.com/news/cisco-launches-splunk-secops-security-111219304.html",
+      "thumbnail": "https://media.zenfs.com/en/verdict_626/1f08535a401cd01763bff5c2bec66ddc.jpg"
+    },
+    {
+      "title": "What Could Cisco (CSCO) Gain From Its New AI Security Push?",
+      "summary": "Cisco Systems (NasdaqGS: CSCO) launched Splunk SecOps on Amazon Web Services as an AI-enabled security operations platform. The new software-as-a-service product combines Splunk security tools with AWS infrastructure to automate incident response and threat detection. Cisco and AWS are targeting cloud-focused enterprises that want unified visibility across security workflows hosted on Amazon's public cloud. The arrival of Splunk SecOps on AWS is a fresh factor to weigh alongside the rest of...",
       "publisher": "Simply Wall St.",
-      "published_utc": "2026-11-28T02:09:47Z",
-      "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-expands-ai-020947010.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-expands-ai-020947010.html",
+      "published_utc": "2026-12-01T03:11:02Z",
+      "url": "https://finance.yahoo.com/technology/ai/articles/could-cisco-csco-gain-ai-031102676.html",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/could-cisco-csco-gain-ai-031102676.html",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
     },
     {
-      "title": "Cisco (CSCO) Upgraded to Strong Buy: Here's Why",
-      "summary": "Cisco (CSCO) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #1 (Strong Buy).",
-      "publisher": "Zacks",
-      "published_utc": "2026-11-27T16:00:03Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-csco-upgraded-strong-buy-160003728.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-csco-upgraded-strong-buy-160003728.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/c2fdcaac033e049c74f38d188afcc9f9.jpg_up.jpg"
+      "title": "Is Cisco Stock Now A Different Bet?",
+      "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+      "publisher": "Trefis",
+      "published_utc": "2026-11-30T14:09:37Z",
+      "url": "https://www.trefis.com/stock/csco/articles/629738/is-cisco-stock-now-a-different-bet/2026-11-30",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-now-different-bet-140937241.html",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/74cd6d277b6b12eba5210fda18f54197.jpg"
     },
     {
-      "title": "Exploits Arrive in “10 to 15 Minutes,” Patches in 45 Days, per Cisco’s Jeetu Patel. Cue CrowdStrike",
-      "summary": "Key TakeawaysCisco’s Jeetu Patel says attackers can exploit a newly announced software flaw within 10 to 15 minutes, while patching takes about 45 days. Patching faster brings its own risk, as recent outages at JPMorgan Chase and Microsoft show.",
-      "publisher": "TIKR",
-      "published_utc": "2026-11-27T13:35:36Z",
-      "url": "https://www.tikr.com/blog/exploits-arrive-in-10-to-15-minutes-patches-in-45-days-per-ciscos-jeetu-patel-cue-crowdstrike?ref=yahoofinance&tlnk=yf-261127-27866rp2",
-      "yahoo_url": "https://finance.yahoo.com/technology/articles/exploits-arrive-10-15-minutes-133536775.html",
-      "thumbnail": "https://media.zenfs.com/en/tikr_258/7137d2b8df2868d4ed434ad6d9cb46f7"
-    },
-    {
-      "title": "Wall Street Analysts Think Cisco (CSCO) Is a Good Investment: Is It?",
-      "summary": "According to the average brokerage recommendation (ABR), one should invest in Cisco (CSCO). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?",
-      "publisher": "Zacks",
-      "published_utc": "2026-11-27T13:30:03Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-cisco-133003299.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-cisco-133003299.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/0c6f98f4bf655bec3b199bc1a71b8b85.jpg_up.jpg"
-    },
-    {
-      "title": "Top Big Data Stocks to Tap the Growing AI-Driven Opportunity",
-      "summary": "Cisco, Salesforce and Dell Technologies are tapping the growing AI-driven Big Data opportunity as demand for advanced infrastructure and analytics accelerates.",
-      "publisher": "Zacks",
-      "published_utc": "2026-11-27T13:27:00Z",
-      "url": "https://finance.yahoo.com/technology/ai/articles/top-big-data-stocks-tap-132700343.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/top-big-data-stocks-tap-132700343.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/7e65418edbf7491f843b8e0de38cb899.jpg_up.jpg"
-    },
-    {
-      "title": "Investors Heavily Search Cisco Systems, Inc. (CSCO): Here is What You Need to Know",
-      "summary": "Recently, Zacks.com users have been paying close attention to Cisco (CSCO). This makes it worthwhile to examine what the stock has in store.",
-      "publisher": "Zacks",
-      "published_utc": "2026-11-27T13:00:03Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-cisco-systems-130003652.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-cisco-systems-130003652.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/21b1f011539d3e31c28282071d344177.jpg_up.jpg"
-    },
-    {
-      "title": "50 ETFs Add to Cisco (CSCO) Holdings on Nov. 25",
-      "summary": "ETFs bought $87.4 million of Cisco stock on Wednesday, with 50 buyers against 19 sellers.",
-      "publisher": "GuruFocus.com",
-      "published_utc": "2026-11-27T11:01:23Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/50-etfs-add-cisco-csco-110123778.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/50-etfs-add-cisco-csco-110123778.html",
-      "thumbnail": null
+      "title": "Is Cisco Systems Stock Outperforming the S&P 500?",
+      "summary": "While Cisco Systems has outpaced the S&P 500 Index over the past year, analysts are cautiously optimistic about the stock’s prospects.",
+      "publisher": "Barchart",
+      "published_utc": "2026-11-30T12:51:51Z",
+      "url": "https://www.barchart.com/story/news/9055030/is-cisco-systems-stock-outperforming-the-s-p-500",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-stock-outperforming-p-125151924.html",
+      "thumbnail": "https://media.zenfs.com/en/barchart_com_477/bec27416fdbe79bd1eb29e2bdbc3efb1.jpg_up.jpg"
     }
   ]
 }
