@@ -1,44 +1,44 @@
 {
-  "generated_utc": "2026-12-01T11:44:38.012339Z",
+  "generated_utc": "2026-12-02T18:11:16.853741Z",
   "symbol": "CSCO",
   "company": "Cisco",
   "article_count": 4,
   "articles": [
     {
-      "title": "Cisco launches Splunk SecOps security operations solution on AWS",
-      "summary": "The security solution aims to support threat detection, investigation and response within AWS environments.",
-      "publisher": "Verdict",
-      "published_utc": "2026-12-01T11:12:19Z",
-      "url": "https://www.verdict.co.uk/cisco-launches-splunk-secops-aws/",
-      "yahoo_url": "https://finance.yahoo.com/news/cisco-launches-splunk-secops-security-111219304.html",
-      "thumbnail": "https://media.zenfs.com/en/verdict_626/1f08535a401cd01763bff5c2bec66ddc.jpg"
+      "title": "Cisco Is Up 34% This Year While IBM Is Down 14%. Here’s How Their Dividends Compare",
+      "summary": "One tech giant is riding an AI networking boom while the other is nursing a brutal summer selloff. For retirees who need dependable income, the stock with the better story may not be the one that deserves their money.",
+      "publisher": "24/7 Wall St.",
+      "published_utc": "2026-12-02T17:47:07Z",
+      "url": "https://247wallst.com/investing/2026/12/02/cisco-is-up-34-this-year-while-ibm-is-down-14-heres-how-their-dividends-compare/",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-34-while-ibm-down-174707851.html",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/9131f06bb62a81425dcbcbc7fab970dd.jpg"
     },
     {
-      "title": "What Could Cisco (CSCO) Gain From Its New AI Security Push?",
-      "summary": "Cisco Systems (NasdaqGS: CSCO) launched Splunk SecOps on Amazon Web Services as an AI-enabled security operations platform. The new software-as-a-service product combines Splunk security tools with AWS infrastructure to automate incident response and threat detection. Cisco and AWS are targeting cloud-focused enterprises that want unified visibility across security workflows hosted on Amazon's public cloud. The arrival of Splunk SecOps on AWS is a fresh factor to weigh alongside the rest of...",
-      "publisher": "Simply Wall St.",
-      "published_utc": "2026-12-01T03:11:02Z",
-      "url": "https://finance.yahoo.com/technology/ai/articles/could-cisco-csco-gain-ai-031102676.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/could-cisco-csco-gain-ai-031102676.html",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
+      "title": "Thales Alenia Space, Cisco announce orbit AI partnership",
+      "summary": "Dec 2 (Reuters) - Thales Alenia Space, a joint venture of Thales and Leonardo, and US group Cisco have partnered to develop infrastructure for processing data in orbit using artificial intelligence,",
+      "publisher": "Reuters",
+      "published_utc": "2026-12-02T06:33:13Z",
+      "url": "https://finance.yahoo.com/technology/ai/articles/thales-alenia-space-cisco-announce-063313188.html",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/thales-alenia-space-cisco-announce-063313188.html",
+      "thumbnail": "https://media.zenfs.com/en/reuters.com/1a2afe7bb20d945c0cc106529c6a785e.jpg_up.jpg"
     },
     {
-      "title": "Is Cisco Stock Now A Different Bet?",
-      "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+      "title": "Cisco Systems Sees AI Fueling Optics Growth as Hyperscaler Demand Ramps Up",
+      "summary": "Cisco Systems (NASDAQ:CSCO) is seeing rapid growth in coherent optical products used to connect data centers, while its multi-billion-dollar optics business inside data centers remains underappreciated, an executive said at the UBS Global Technology and AI Conference. Bill Gartner, senior vice pres",
+      "publisher": "MarketBeat",
+      "published_utc": "2026-12-02T04:12:09Z",
+      "url": "https://www.marketbeat.com/instant-alerts/event-cisco-systems-sees-ai-fueling-optics-growth-as-hyperscaler-demand-ramps-up-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-sees-ai-fueling-041209878.html",
+      "thumbnail": "https://media.zenfs.com/en/marketbeat_955/200f6fa2b9d37a1e1c5ca96292153a58.jpg_up.jpg"
+    },
+    {
+      "title": "Has Cisco's Story Changed Since You Bought It?",
+      "summary": "Cisco Systems stock closed at about $98 on Monday, which is about 26 times what the company earned over the past year. The S&P 500, taken as one company, trades at about 22 times. When you pay more than the market, you want to know what kind of business you are buying. In the summer of 2025, Cisco's management was talking up its move toward software and recurring revenue. Today the talk is about an AI networking boom, and that shift has turned Cisco into a faster-growing, more hardware-driven co",
       "publisher": "Trefis",
-      "published_utc": "2026-11-30T14:09:37Z",
-      "url": "https://www.trefis.com/stock/csco/articles/629738/is-cisco-stock-now-a-different-bet/2026-11-30",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-now-different-bet-140937241.html",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/74cd6d277b6b12eba5210fda18f54197.jpg"
-    },
-    {
-      "title": "Is Cisco Systems Stock Outperforming the S&P 500?",
-      "summary": "While Cisco Systems has outpaced the S&P 500 Index over the past year, analysts are cautiously optimistic about the stock’s prospects.",
-      "publisher": "Barchart",
-      "published_utc": "2026-11-30T12:51:51Z",
-      "url": "https://www.barchart.com/story/news/9055030/is-cisco-systems-stock-outperforming-the-s-p-500",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-stock-outperforming-p-125151924.html",
-      "thumbnail": "https://media.zenfs.com/en/barchart_com_477/bec27416fdbe79bd1eb29e2bdbc3efb1.jpg_up.jpg"
+      "published_utc": "2026-12-01T18:29:08Z",
+      "url": "https://www.trefis.com/stock/csco/articles/630173/has-cisco-s-story-changed-since-you-bought-it/2026-12-01",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/ciscos-story-changed-since-bought-182908873.html",
+      "thumbnail": null
     }
   ]
 }
