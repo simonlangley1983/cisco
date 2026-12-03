@@ -1,44 +1,62 @@
 {
-  "generated_utc": "2026-12-02T18:11:16.853741Z",
+  "generated_utc": "2026-12-03T22:05:11.258141Z",
   "symbol": "CSCO",
   "company": "Cisco",
-  "article_count": 4,
+  "article_count": 6,
   "articles": [
     {
-      "title": "Cisco Is Up 34% This Year While IBM Is Down 14%. Here’s How Their Dividends Compare",
-      "summary": "One tech giant is riding an AI networking boom while the other is nursing a brutal summer selloff. For retirees who need dependable income, the stock with the better story may not be the one that deserves their money.",
-      "publisher": "24/7 Wall St.",
-      "published_utc": "2026-12-02T17:47:07Z",
-      "url": "https://247wallst.com/investing/2026/12/02/cisco-is-up-34-this-year-while-ibm-is-down-14-heres-how-their-dividends-compare/",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-34-while-ibm-down-174707851.html",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/9131f06bb62a81425dcbcbc7fab970dd.jpg"
+      "title": "The Strategy Trimmed Cisco Systems (CSCO) on Strength",
+      "summary": "The London Company, an investment management company, released its third-quarter 2026 investor letter for its “The London Company Income Equity Strategy”. The copy of the letter can be downloaded here. U.S. equities posted mixed results in the third quarter. The Russell 3000 returned 1.4%, while many individual stocks—particularly Small Caps—declined. The Fed raised rates by […]",
+      "publisher": "Insider Monkey",
+      "published_utc": "2026-12-03T16:47:17Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-trimmed-cisco-systems-csco-164717205.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/strategy-trimmed-cisco-systems-csco-164717205.html",
+      "thumbnail": "https://media.zenfs.com/en/insidermonkey.com/eb11909b1978a4f5922b121c72239af5.jpg"
     },
     {
-      "title": "Thales Alenia Space, Cisco announce orbit AI partnership",
-      "summary": "Dec 2 (Reuters) - Thales Alenia Space, a joint venture of Thales and Leonardo, and US group Cisco have partnered to develop infrastructure for processing data in orbit using artificial intelligence,",
-      "publisher": "Reuters",
-      "published_utc": "2026-12-02T06:33:13Z",
-      "url": "https://finance.yahoo.com/technology/ai/articles/thales-alenia-space-cisco-announce-063313188.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/thales-alenia-space-cisco-announce-063313188.html",
-      "thumbnail": "https://media.zenfs.com/en/reuters.com/1a2afe7bb20d945c0cc106529c6a785e.jpg_up.jpg"
+      "title": "Marvell’s CEO Says There’s “No Longer a Market for Dedicated UAL Switches.” That’s a Warning for Astera Labs",
+      "summary": "Key TakeawaysMarvell CEO Matt Murphy said there’s no longer a market for dedicated UALink switches, days after Astera Labs jumped 18% in a week on Amazon’s Trainium plans. If AI racks settle on Ethernet, Astera loses the higher-value switch it tied to 2027 launches, and sellers like Marvell and Cisco stand to win.",
+      "publisher": "TIKR",
+      "published_utc": "2026-12-03T16:31:42Z",
+      "url": "https://www.tikr.com/blog/marvells-ceo-says-theres-no-longer-a-market-for-dedicated-ual-switches-thats-a-warning-for-astera-labs?ref=yahoofinance&tlnk=yf-261203-rf5jgcf2",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-says-no-longer-163142759.html",
+      "thumbnail": "https://media.zenfs.com/en/tikr_258/a78e90ce99afb7d0659638fd8fa75736"
     },
     {
-      "title": "Cisco Systems Sees AI Fueling Optics Growth as Hyperscaler Demand Ramps Up",
-      "summary": "Cisco Systems (NASDAQ:CSCO) is seeing rapid growth in coherent optical products used to connect data centers, while its multi-billion-dollar optics business inside data centers remains underappreciated, an executive said at the UBS Global Technology and AI Conference. Bill Gartner, senior vice pres",
-      "publisher": "MarketBeat",
-      "published_utc": "2026-12-02T04:12:09Z",
-      "url": "https://www.marketbeat.com/instant-alerts/event-cisco-systems-sees-ai-fueling-optics-growth-as-hyperscaler-demand-ramps-up-2026-12-01/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-sees-ai-fueling-041209878.html",
-      "thumbnail": "https://media.zenfs.com/en/marketbeat_955/200f6fa2b9d37a1e1c5ca96292153a58.jpg_up.jpg"
+      "title": "Buy 5 Big Data Behemoths to Strengthen Your Portfolio in December",
+      "summary": "CRM, CSCO, CRWD, TSM and MDB are five big data leaders that stand out as AI adoption, cybersecurity demand and cloud modernization drive growth.",
+      "publisher": "Zacks",
+      "published_utc": "2026-12-03T14:05:00Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/buy-5-big-data-behemoths-140500883.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/buy-5-big-data-behemoths-140500883.html",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/d43cb7b76527c97c59494165d3dffeae.jpg_up.jpg"
     },
     {
-      "title": "Has Cisco's Story Changed Since You Bought It?",
-      "summary": "Cisco Systems stock closed at about $98 on Monday, which is about 26 times what the company earned over the past year. The S&P 500, taken as one company, trades at about 22 times. When you pay more than the market, you want to know what kind of business you are buying. In the summer of 2025, Cisco's management was talking up its move toward software and recurring revenue. Today the talk is about an AI networking boom, and that shift has turned Cisco into a faster-growing, more hardware-driven co",
+      "title": "Armenia's chip sector is strong in design but thin on home-grown products, industry body says",
+      "summary": "IntelliNews summary: Synopsys Armenia had 1,340 employees in December 2025, against 114 at National Instruments, 83 at Cisco and 71 at Microchip. Only 26 students are enrolled in the IC Design Software MSc, the course closest to the industry's needs, out of 499 in related programmes.",
+      "publisher": "IntelliNews",
+      "published_utc": "2026-12-03T12:36:22Z",
+      "url": "http://www.intellinews.com/armenia-s-chip-sector-is-strong-in-design-but-thin-on-home-grown-products-industry-body-says-490395/",
+      "yahoo_url": "https://finance.yahoo.com/technology/articles/armenias-chip-sector-strong-design-123622199.html",
+      "thumbnail": "https://media.zenfs.com/en/intellinews_516/916719b56cb87fdeed97ef3f0b9463a5.jpg_up.jpg"
+    },
+    {
+      "title": "Should Cisco Stock Owners Worry About This Quiet Shift?",
+      "summary": "At Wednesday's close of $101.44, Cisco Systems stock costs about 27 times what the company earned over the past year, against about 22 times for the S&P 500 taken as one company. If you pay that premium, you should know what business you are buying. In August 2025, management was talking about moving Cisco toward more software and repeat, subscription-style revenue. On the November 2026 call, the talk was about networking gear for AI. So what changed, and does it matter to you.",
       "publisher": "Trefis",
-      "published_utc": "2026-12-01T18:29:08Z",
-      "url": "https://www.trefis.com/stock/csco/articles/630173/has-cisco-s-story-changed-since-you-bought-it/2026-12-01",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/ciscos-story-changed-since-bought-182908873.html",
+      "published_utc": "2026-12-03T12:27:11Z",
+      "url": "https://www.trefis.com/stock/csco/articles/630987/should-cisco-stock-owners-worry-about-this-quiet-shift/2026-12-03",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-owners-worry-quiet-122711213.html",
       "thumbnail": null
+    },
+    {
+      "title": "Cisco Layoffs: What to Know About CSCO Stock Amid a Fresh Wave of Job Cuts",
+      "summary": "Cisco confirms that it's planning to eliminate another 182 roles. Here’s what the newest layoffs mean for CSCO stock.",
+      "publisher": "Barchart",
+      "published_utc": "2026-12-02T21:37:00Z",
+      "url": "https://www.barchart.com/story/news/9108709/cisco-layoffs-what-to-know-about-csco-stock-amid-a-fresh-wave-of-job-cuts",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-layoffs-know-csco-stock-213700278.html",
+      "thumbnail": "https://media.zenfs.com/en/barchart_com_477/bec27416fdbe79bd1eb29e2bdbc3efb1.jpg_up.jpg"
     }
   ]
 }
