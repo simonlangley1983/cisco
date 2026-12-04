@@ -1,9 +1,36 @@
 {
-  "generated_utc": "2026-12-03T22:05:11.258141Z",
+  "generated_utc": "2026-12-04T11:31:21.931269Z",
   "symbol": "CSCO",
   "company": "Cisco",
   "article_count": 6,
   "articles": [
+    {
+      "title": "Is Space Data Centres Altering The Investment Case For Thales Stock (ENXTPA:HO)?",
+      "summary": "Cisco and Thales Alenia Space previously announced a collaboration to build secure, resilient and energy efficient orbital data centres and AI capable space computing infrastructure for Europe, designed to work closely with terrestrial networks and targeted for full operations in the early 2030s. The project pushes Thales further into space based digital infrastructure, linking its space engineering, defence electronics and cybersecurity capabilities to long term demand for secure computing...",
+      "publisher": "Simply Wall St.",
+      "published_utc": "2026-12-04T08:17:47Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/space-data-centres-altering-investment-081747527.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/space-data-centres-altering-investment-081747527.html",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/d5a4184a23616b1f9a7e12a4c834fa04.jpg"
+    },
+    {
+      "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
+      "summary": "CRM, CSCO, CRWD, TSM and MDB offer big data exposure, backed by AI demand, strong guidance, expanding platforms and improving earnings prospects.",
+      "publisher": "Zacks",
+      "published_utc": "2026-12-04T07:46:00Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/a93223749b9366fe082c80e40b692962.jpg_up.jpg"
+    },
+    {
+      "title": "Cisco (CSCO) Opens Shirudo To Build Self Defending Cyber Infrastructure",
+      "summary": "Cisco Systems (NasdaqGS:CSCO) and OpenAI announced Shirudo, an open source self defending infrastructure project built on eBPF and AI. The Shirudo framework is designed to spot and contain cyberattacks in real time while keeping core applications online. Cisco plans to open the Shirudo codebase to external developers so security teams can adapt the tooling to their own environments. Shirudo's launch hints at a broader Cisco and OpenAI push into autonomous cyber defense that goes beyond this...",
+      "publisher": "Simply Wall St.",
+      "published_utc": "2026-12-04T05:22:42Z",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cisco-csco-opens-shirudo-build-052242791.html",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-csco-opens-shirudo-build-052242791.html",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
+    },
     {
       "title": "The Strategy Trimmed Cisco Systems (CSCO) on Strength",
       "summary": "The London Company, an investment management company, released its third-quarter 2026 investor letter for its “The London Company Income Equity Strategy”. The copy of the letter can be downloaded here. U.S. equities posted mixed results in the third quarter. The Russell 3000 returned 1.4%, while many individual stocks—particularly Small Caps—declined. The Fed raised rates by […]",
@@ -30,33 +57,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/buy-5-big-data-behemoths-140500883.html",
       "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/buy-5-big-data-behemoths-140500883.html",
       "thumbnail": "https://media.zenfs.com/en/zacks.com/d43cb7b76527c97c59494165d3dffeae.jpg_up.jpg"
-    },
-    {
-      "title": "Armenia's chip sector is strong in design but thin on home-grown products, industry body says",
-      "summary": "IntelliNews summary: Synopsys Armenia had 1,340 employees in December 2025, against 114 at National Instruments, 83 at Cisco and 71 at Microchip. Only 26 students are enrolled in the IC Design Software MSc, the course closest to the industry's needs, out of 499 in related programmes.",
-      "publisher": "IntelliNews",
-      "published_utc": "2026-12-03T12:36:22Z",
-      "url": "http://www.intellinews.com/armenia-s-chip-sector-is-strong-in-design-but-thin-on-home-grown-products-industry-body-says-490395/",
-      "yahoo_url": "https://finance.yahoo.com/technology/articles/armenias-chip-sector-strong-design-123622199.html",
-      "thumbnail": "https://media.zenfs.com/en/intellinews_516/916719b56cb87fdeed97ef3f0b9463a5.jpg_up.jpg"
-    },
-    {
-      "title": "Should Cisco Stock Owners Worry About This Quiet Shift?",
-      "summary": "At Wednesday's close of $101.44, Cisco Systems stock costs about 27 times what the company earned over the past year, against about 22 times for the S&P 500 taken as one company. If you pay that premium, you should know what business you are buying. In August 2025, management was talking about moving Cisco toward more software and repeat, subscription-style revenue. On the November 2026 call, the talk was about networking gear for AI. So what changed, and does it matter to you.",
-      "publisher": "Trefis",
-      "published_utc": "2026-12-03T12:27:11Z",
-      "url": "https://www.trefis.com/stock/csco/articles/630987/should-cisco-stock-owners-worry-about-this-quiet-shift/2026-12-03",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-owners-worry-quiet-122711213.html",
-      "thumbnail": null
-    },
-    {
-      "title": "Cisco Layoffs: What to Know About CSCO Stock Amid a Fresh Wave of Job Cuts",
-      "summary": "Cisco confirms that it's planning to eliminate another 182 roles. Here’s what the newest layoffs mean for CSCO stock.",
-      "publisher": "Barchart",
-      "published_utc": "2026-12-02T21:37:00Z",
-      "url": "https://www.barchart.com/story/news/9108709/cisco-layoffs-what-to-know-about-csco-stock-amid-a-fresh-wave-of-job-cuts",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-layoffs-know-csco-stock-213700278.html",
-      "thumbnail": "https://media.zenfs.com/en/barchart_com_477/bec27416fdbe79bd1eb29e2bdbc3efb1.jpg_up.jpg"
     }
   ]
 }
