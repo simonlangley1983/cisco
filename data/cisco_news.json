@@ -1,62 +1,71 @@
 {
-  "generated_utc": "2026-12-04T11:31:21.931269Z",
+  "generated_utc": "2026-12-05T04:16:54.147190Z",
   "symbol": "CSCO",
   "company": "Cisco",
-  "article_count": 6,
+  "article_count": 7,
   "articles": [
     {
-      "title": "Is Space Data Centres Altering The Investment Case For Thales Stock (ENXTPA:HO)?",
-      "summary": "Cisco and Thales Alenia Space previously announced a collaboration to build secure, resilient and energy efficient orbital data centres and AI capable space computing infrastructure for Europe, designed to work closely with terrestrial networks and targeted for full operations in the early 2030s. The project pushes Thales further into space based digital infrastructure, linking its space engineering, defence electronics and cybersecurity capabilities to long term demand for secure computing...",
+      "title": "Learn Why The Bull Case For Cisco Stock Could Change Following Earnings Estimate Upgrades",
+      "summary": "Cisco Systems and Amazon Web Services recently launched Splunk SecOps on AWS in beta, along with Quali Stack Automation becoming orderable through Cisco, adding AI driven security operations and full stack deployment automation to Cisco's portfolio. The combination of autonomous AI security agents, open source self defending infrastructure with OpenAI, and blueprint based AI infrastructure deployment points to Cisco focusing heavily on AI centric networking and security use cases across its...",
       "publisher": "Simply Wall St.",
-      "published_utc": "2026-12-04T08:17:47Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/space-data-centres-altering-investment-081747527.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/space-data-centres-altering-investment-081747527.html",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/d5a4184a23616b1f9a7e12a4c834fa04.jpg"
-    },
-    {
-      "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
-      "summary": "CRM, CSCO, CRWD, TSM and MDB offer big data exposure, backed by AI demand, strong guidance, expanding platforms and improving earnings prospects.",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-04T07:46:00Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/a93223749b9366fe082c80e40b692962.jpg_up.jpg"
-    },
-    {
-      "title": "Cisco (CSCO) Opens Shirudo To Build Self Defending Cyber Infrastructure",
-      "summary": "Cisco Systems (NasdaqGS:CSCO) and OpenAI announced Shirudo, an open source self defending infrastructure project built on eBPF and AI. The Shirudo framework is designed to spot and contain cyberattacks in real time while keeping core applications online. Cisco plans to open the Shirudo codebase to external developers so security teams can adapt the tooling to their own environments. Shirudo's launch hints at a broader Cisco and OpenAI push into autonomous cyber defense that goes beyond this...",
-      "publisher": "Simply Wall St.",
-      "published_utc": "2026-12-04T05:22:42Z",
-      "url": "https://finance.yahoo.com/technology/ai/articles/cisco-csco-opens-shirudo-build-052242791.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-csco-opens-shirudo-build-052242791.html",
+      "published_utc": "2026-12-04T21:19:54Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-cisco-211954088.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-cisco-211954088.html",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
     },
     {
-      "title": "The Strategy Trimmed Cisco Systems (CSCO) on Strength",
-      "summary": "The London Company, an investment management company, released its third-quarter 2026 investor letter for its “The London Company Income Equity Strategy”. The copy of the letter can be downloaded here. U.S. equities posted mixed results in the third quarter. The Russell 3000 returned 1.4%, while many individual stocks—particularly Small Caps—declined. The Fed raised rates by […]",
-      "publisher": "Insider Monkey",
-      "published_utc": "2026-12-03T16:47:17Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-trimmed-cisco-systems-csco-164717205.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/strategy-trimmed-cisco-systems-csco-164717205.html",
-      "thumbnail": "https://media.zenfs.com/en/insidermonkey.com/eb11909b1978a4f5922b121c72239af5.jpg"
-    },
-    {
-      "title": "Marvell’s CEO Says There’s “No Longer a Market for Dedicated UAL Switches.” That’s a Warning for Astera Labs",
-      "summary": "Key TakeawaysMarvell CEO Matt Murphy said there’s no longer a market for dedicated UALink switches, days after Astera Labs jumped 18% in a week on Amazon’s Trainium plans. If AI racks settle on Ethernet, Astera loses the higher-value switch it tied to 2027 launches, and sellers like Marvell and Cisco stand to win.",
-      "publisher": "TIKR",
-      "published_utc": "2026-12-03T16:31:42Z",
-      "url": "https://www.tikr.com/blog/marvells-ceo-says-theres-no-longer-a-market-for-dedicated-ual-switches-thats-a-warning-for-astera-labs?ref=yahoofinance&tlnk=yf-261203-rf5jgcf2",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/marvell-ceo-says-no-longer-163142759.html",
-      "thumbnail": "https://media.zenfs.com/en/tikr_258/a78e90ce99afb7d0659638fd8fa75736"
-    },
-    {
-      "title": "Buy 5 Big Data Behemoths to Strengthen Your Portfolio in December",
-      "summary": "CRM, CSCO, CRWD, TSM and MDB are five big data leaders that stand out as AI adoption, cybersecurity demand and cloud modernization drive growth.",
+      "title": "Cisco & 2 Momentum Stocks to Buy Now for Strong 2027 Upside",
+      "summary": "Cisco Systems, Millicom and Woodward emerge as top Driehaus momentum picks, backed by positive price trends and projected earnings growth.",
       "publisher": "Zacks",
-      "published_utc": "2026-12-03T14:05:00Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/buy-5-big-data-behemoths-140500883.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/buy-5-big-data-behemoths-140500883.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/d43cb7b76527c97c59494165d3dffeae.jpg_up.jpg"
+      "published_utc": "2026-12-04T19:00:00Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-2-momentum-stocks-buy-190000240.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-2-momentum-stocks-buy-190000240.html",
+      "thumbnail": null
+    },
+    {
+      "title": "Why Cisco (CSCO) Might be Well Poised for a Surge",
+      "summary": "Cisco Systems (CSCO) shares have started gaining and might continue moving higher in the near term, as indicated by solid earnings estimate revisions.",
+      "publisher": "Zacks",
+      "published_utc": "2026-12-04T16:20:03Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-cisco-csco-might-well-162003517.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/why-cisco-csco-might-well-162003517.html",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/f889276f4a638f3c7a79c0e3e6b768c1.jpg_up.jpg"
+    },
+    {
+      "title": "Cisco Systems (CSCO) is a Great Momentum Stock: Should You Buy?",
+      "summary": "Does Cisco Systems (CSCO) have what it takes to be a top stock pick for momentum investors? Let's find out.",
+      "publisher": "Zacks",
+      "published_utc": "2026-12-04T16:00:05Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-great-momentum-160005201.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-great-momentum-160005201.html",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/c65fb4556b91b6c9dc83e4eff25fede0.jpg"
+    },
+    {
+      "title": "Cisco Systems (CSCO) Just Overtook the 50-Day Moving Average",
+      "summary": "Good things could be on the horizon when a stock surpasses the 50-Day simple moving average. How should investors react?",
+      "publisher": "Zacks",
+      "published_utc": "2026-12-04T13:30:02Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-just-overtook-133002365.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-just-overtook-133002365.html",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/39dfb058875b6e691de9136bc97a47b4.jpg_up.jpg"
+    },
+    {
+      "title": "Cisco Systems (CSCO) Recently Broke Out Above the 200-Day Moving Average",
+      "summary": "Is it a good or bad thing when a stock surpasses resistance at the 200-day simple moving average?",
+      "publisher": "Zacks",
+      "published_utc": "2026-12-04T13:30:01Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-recently-broke-133001219.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-recently-broke-133001219.html",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/0c6f98f4bf655bec3b199bc1a71b8b85.jpg_up.jpg"
+    },
+    {
+      "title": "If You Invested $1000 in Cisco Systems a Decade Ago, This is How Much It'd Be Worth Now",
+      "summary": "Investing in certain stocks can pay off in the long run, especially if you hold on for a decade or more.",
+      "publisher": "Zacks",
+      "published_utc": "2026-12-04T12:30:02Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-cisco-systems-decade-123002955.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-cisco-systems-decade-123002955.html",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/1a018a29aef5adbf5b4319f32058e209.jpg_up.jpg"
     }
   ]
 }
