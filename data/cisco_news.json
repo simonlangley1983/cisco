@@ -1,9 +1,27 @@
 {
-  "generated_utc": "2026-12-05T04:16:54.147190Z",
+  "generated_utc": "2026-12-06T03:54:43.498450Z",
   "symbol": "CSCO",
   "company": "Cisco",
   "article_count": 7,
   "articles": [
+    {
+      "title": "Cisco Stock And AI Infrastructure Names Worth Watching Before the Fed Decision",
+      "summary": "AI infrastructure stocks are suddenly in the crosshairs again as the market braces for the final 2026 Fed meeting, a possible rate hike, and a more uncertain 2027 path. Higher borrowing costs can rattle valuations, yet they also shake loose opportunities when sentiment swings too far. This article walks through three stocks exposed to this macro and AI story, explaining where the catalysts might help rather than hurt. The three stocks that follow are a sample set only, and the broader screen...",
+      "publisher": "Simply Wall St.",
+      "published_utc": "2026-12-05T09:12:57Z",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cisco-stock-ai-infrastructure-names-091257898.html",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-stock-ai-infrastructure-names-091257898.html",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
+    },
+    {
+      "title": "Cisco Soars 13% in a Week on NSA’s Post-Quantum Warning: Jeetu Patel Calls Security “The Issue of Our Time”",
+      "summary": "Key TakeawaysCisco rose 13% in a week after Anthropic research on a quantum attack and an NSA push for a faster switch to post-quantum encryption. Palo Alto Networks and Cloudflare rose about twice as much, but Cisco’s network gear also sits in the path of any encryption upgrade.",
+      "publisher": "TIKR",
+      "published_utc": "2026-12-05T08:42:18Z",
+      "url": "https://www.tikr.com/blog/cisco-soars-13-in-a-week-on-nsas-post-quantum-warning-jeetu-patel-calls-security-the-issue-of-our-time?ref=yahoofinance&tlnk=yf-261205-mhcvvwrv",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-soars-13-week-nsa-084218707.html",
+      "thumbnail": "https://media.zenfs.com/en/tikr_258/1d15827d86fd1c246cabf47e51a55e97"
+    },
     {
       "title": "Learn Why The Bull Case For Cisco Stock Could Change Following Earnings Estimate Upgrades",
       "summary": "Cisco Systems and Amazon Web Services recently launched Splunk SecOps on AWS in beta, along with Quali Stack Automation becoming orderable through Cisco, adding AI driven security operations and full stack deployment automation to Cisco's portfolio. The combination of autonomous AI security agents, open source self defending infrastructure with OpenAI, and blueprint based AI infrastructure deployment points to Cisco focusing heavily on AI centric networking and security use cases across its...",
@@ -48,24 +66,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-just-overtook-133002365.html",
       "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-just-overtook-133002365.html",
       "thumbnail": "https://media.zenfs.com/en/zacks.com/39dfb058875b6e691de9136bc97a47b4.jpg_up.jpg"
-    },
-    {
-      "title": "Cisco Systems (CSCO) Recently Broke Out Above the 200-Day Moving Average",
-      "summary": "Is it a good or bad thing when a stock surpasses resistance at the 200-day simple moving average?",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-04T13:30:01Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-recently-broke-133001219.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-recently-broke-133001219.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/0c6f98f4bf655bec3b199bc1a71b8b85.jpg_up.jpg"
-    },
-    {
-      "title": "If You Invested $1000 in Cisco Systems a Decade Ago, This is How Much It'd Be Worth Now",
-      "summary": "Investing in certain stocks can pay off in the long run, especially if you hold on for a decade or more.",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-04T12:30:02Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-cisco-systems-decade-123002955.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-cisco-systems-decade-123002955.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/1a018a29aef5adbf5b4319f32058e209.jpg_up.jpg"
     }
   ]
 }
