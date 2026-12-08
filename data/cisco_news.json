@@ -1,71 +1,53 @@
 {
-  "generated_utc": "2026-12-07T04:13:46.956445Z",
+  "generated_utc": "2026-12-08T08:10:07.683977Z",
   "symbol": "CSCO",
   "company": "Cisco",
-  "article_count": 7,
+  "article_count": 5,
   "articles": [
     {
-      "title": "Cisco Stock And AI Infrastructure Names Worth Watching Before the Fed Decision",
-      "summary": "AI infrastructure stocks are suddenly in the crosshairs again as the market braces for the final 2026 Fed meeting, a possible rate hike, and a more uncertain 2027 path. Higher borrowing costs can rattle valuations, yet they also shake loose opportunities when sentiment swings too far. This article walks through three stocks exposed to this macro and AI story, explaining where the catalysts might help rather than hurt. The three stocks that follow are a sample set only, and the broader screen...",
+      "title": "Why Cisco isn't worried about AI infrastructure spending: CEO explains",
+      "summary": "Cisco (CSCO) CEO Chuck Robbins sits down with Deirdre Bosa to share his thoughts on the neoclouds and whether capital is a worrisome bottleneck for the AI industry.",
+      "publisher": "Yahoo Finance Video",
+      "published_utc": "2026-12-07T22:18:42Z",
+      "url": "https://finance.yahoo.com/video/why-cisco-isnt-worried-about-ai-infrastructure-spending-ceo-explains-221842336.html",
+      "yahoo_url": "https://finance.yahoo.com/video/why-cisco-isnt-worried-about-ai-infrastructure-spending-ceo-explains-221842336.html",
+      "thumbnail": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/video-frame-1796681887354_3669.jpg_44c8945e93d1079e5207128753f6ec592a882384760905b74485417933dc3c43.jpg"
+    },
+    {
+      "title": "What Will Decide Cisco Stock Over The Coming Six Months?",
+      "summary": "For questions about this article or underlying research, email help@trefis.com.",
+      "publisher": "Trefis",
+      "published_utc": "2026-12-07T20:46:54Z",
+      "url": "https://www.trefis.com/stock/csco/articles/631765/what-will-decide-cisco-stock-over-the-coming-six-months/2026-12-07",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/decide-cisco-stock-over-coming-204654586.html",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/2c6894e9b1f31fd3ead7fb164f67793e.jpg"
+    },
+    {
+      "title": "Cisco Systems (CSCO) And Its AI Security Push Following The AWS Launch Valuation Question",
+      "summary": "Cisco Systems (CSCO) has drawn fresh attention after unveiling Splunk SecOps on AWS with Amazon Web Services, a security operations product built on Amazon Bedrock and aimed at AI era threat defense. The recent AI-focused announcements come on the heels of a strong share price run, with Cisco Systems posting a 7 day share price return of 11.55% and a year to date share price return of 43.95%. Multi year total shareholder returns above 100% suggest that momentum has been building rather than...",
       "publisher": "Simply Wall St.",
-      "published_utc": "2026-12-05T09:12:57Z",
-      "url": "https://finance.yahoo.com/technology/ai/articles/cisco-stock-ai-infrastructure-names-091257898.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-stock-ai-infrastructure-names-091257898.html",
+      "published_utc": "2026-12-07T20:12:50Z",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-ai-security-201250675.html",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-ai-security-201250675.html",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
     },
     {
-      "title": "Cisco Soars 13% in a Week on NSA’s Post-Quantum Warning: Jeetu Patel Calls Security “The Issue of Our Time”",
-      "summary": "Key TakeawaysCisco rose 13% in a week after Anthropic research on a quantum attack and an NSA push for a faster switch to post-quantum encryption. Palo Alto Networks and Cloudflare rose about twice as much, but Cisco’s network gear also sits in the path of any encryption upgrade.",
-      "publisher": "TIKR",
-      "published_utc": "2026-12-05T08:42:18Z",
-      "url": "https://www.tikr.com/blog/cisco-soars-13-in-a-week-on-nsas-post-quantum-warning-jeetu-patel-calls-security-the-issue-of-our-time?ref=yahoofinance&tlnk=yf-261205-mhcvvwrv",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-soars-13-week-nsa-084218707.html",
-      "thumbnail": "https://media.zenfs.com/en/tikr_258/1d15827d86fd1c246cabf47e51a55e97"
+      "title": "How the NSA and AI Panic Are Creating a Rally for Cisco Stock Today",
+      "summary": "Concerns about AI-driven threats and existing encryption standards are driving Cisco Systems shares higher. But is CSCO stock out of steam heading into 2027? Let’s find out!",
+      "publisher": "Barchart",
+      "published_utc": "2026-12-07T19:32:50Z",
+      "url": "https://www.barchart.com/story/news/9174204/how-the-nsa-and-ai-panic-are-creating-a-rally-for-cisco-stock-today",
+      "yahoo_url": "https://finance.yahoo.com/technology/articles/nsa-ai-panic-creating-rally-193250381.html",
+      "thumbnail": "https://media.zenfs.com/en/barchart_com_477/bec27416fdbe79bd1eb29e2bdbc3efb1.jpg_up.jpg"
     },
     {
-      "title": "Learn Why The Bull Case For Cisco Stock Could Change Following Earnings Estimate Upgrades",
-      "summary": "Cisco Systems and Amazon Web Services recently launched Splunk SecOps on AWS in beta, along with Quali Stack Automation becoming orderable through Cisco, adding AI driven security operations and full stack deployment automation to Cisco's portfolio. The combination of autonomous AI security agents, open source self defending infrastructure with OpenAI, and blueprint based AI infrastructure deployment points to Cisco focusing heavily on AI centric networking and security use cases across its...",
-      "publisher": "Simply Wall St.",
-      "published_utc": "2026-12-04T21:19:54Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-cisco-211954088.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-cisco-211954088.html",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
-    },
-    {
-      "title": "Cisco & 2 Momentum Stocks to Buy Now for Strong 2027 Upside",
-      "summary": "Cisco Systems, Millicom and Woodward emerge as top Driehaus momentum picks, backed by positive price trends and projected earnings growth.",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-04T19:00:00Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-2-momentum-stocks-buy-190000240.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-2-momentum-stocks-buy-190000240.html",
-      "thumbnail": null
-    },
-    {
-      "title": "Why Cisco (CSCO) Might be Well Poised for a Surge",
-      "summary": "Cisco Systems (CSCO) shares have started gaining and might continue moving higher in the near term, as indicated by solid earnings estimate revisions.",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-04T16:20:03Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-cisco-csco-might-well-162003517.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/why-cisco-csco-might-well-162003517.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/f889276f4a638f3c7a79c0e3e6b768c1.jpg_up.jpg"
-    },
-    {
-      "title": "Cisco Systems (CSCO) is a Great Momentum Stock: Should You Buy?",
-      "summary": "Does Cisco Systems (CSCO) have what it takes to be a top stock pick for momentum investors? Let's find out.",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-04T16:00:05Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-great-momentum-160005201.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-great-momentum-160005201.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/c65fb4556b91b6c9dc83e4eff25fede0.jpg"
-    },
-    {
-      "title": "Cisco Systems (CSCO) Just Overtook the 50-Day Moving Average",
-      "summary": "Good things could be on the horizon when a stock surpasses the 50-Day simple moving average. How should investors react?",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-04T13:30:02Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-just-overtook-133002365.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-just-overtook-133002365.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/39dfb058875b6e691de9136bc97a47b4.jpg_up.jpg"
+      "title": "Cisco Has Raised Its Dividend 62% Since 2017. Here’s What $1,000 Invested Then Would Be Worth Today",
+      "summary": "Wall Street long filed Cisco under boring, yet AI networking demand is rewriting that story. A decade of reinvested dividends tells a surprising tale, but the ride included a brutal 2022 and a catch that income seekers should weigh first.",
+      "publisher": "24/7 Wall St.",
+      "published_utc": "2026-12-07T18:47:15Z",
+      "url": "https://247wallst.com/investing/2026/12/07/cisco-has-raised-its-dividend-62-since-2017-heres-what-1000-invested-then-would-be-worth-today/",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-raised-dividend-62-since-184715446.html",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/884668e38676c7a8fe4d9db3e6fd49c2"
     }
   ]
 }
