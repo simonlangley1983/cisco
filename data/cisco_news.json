@@ -1,53 +1,44 @@
 {
-  "generated_utc": "2026-12-08T08:10:07.683977Z",
+  "generated_utc": "2026-12-09T07:39:15.437513Z",
   "symbol": "CSCO",
   "company": "Cisco",
-  "article_count": 5,
+  "article_count": 4,
   "articles": [
     {
-      "title": "Why Cisco isn't worried about AI infrastructure spending: CEO explains",
-      "summary": "Cisco (CSCO) CEO Chuck Robbins sits down with Deirdre Bosa to share his thoughts on the neoclouds and whether capital is a worrisome bottleneck for the AI industry.",
-      "publisher": "Yahoo Finance Video",
-      "published_utc": "2026-12-07T22:18:42Z",
-      "url": "https://finance.yahoo.com/video/why-cisco-isnt-worried-about-ai-infrastructure-spending-ceo-explains-221842336.html",
-      "yahoo_url": "https://finance.yahoo.com/video/why-cisco-isnt-worried-about-ai-infrastructure-spending-ceo-explains-221842336.html",
-      "thumbnail": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/video-frame-1796681887354_3669.jpg_44c8945e93d1079e5207128753f6ec592a882384760905b74485417933dc3c43.jpg"
-    },
-    {
-      "title": "What Will Decide Cisco Stock Over The Coming Six Months?",
-      "summary": "For questions about this article or underlying research, email help@trefis.com.",
-      "publisher": "Trefis",
-      "published_utc": "2026-12-07T20:46:54Z",
-      "url": "https://www.trefis.com/stock/csco/articles/631765/what-will-decide-cisco-stock-over-the-coming-six-months/2026-12-07",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/decide-cisco-stock-over-coming-204654586.html",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/2c6894e9b1f31fd3ead7fb164f67793e.jpg"
-    },
-    {
-      "title": "Cisco Systems (CSCO) And Its AI Security Push Following The AWS Launch Valuation Question",
-      "summary": "Cisco Systems (CSCO) has drawn fresh attention after unveiling Splunk SecOps on AWS with Amazon Web Services, a security operations product built on Amazon Bedrock and aimed at AI era threat defense. The recent AI-focused announcements come on the heels of a strong share price run, with Cisco Systems posting a 7 day share price return of 11.55% and a year to date share price return of 43.95%. Multi year total shareholder returns above 100% suggest that momentum has been building rather than...",
+      "title": "Comcast (CMCSA) Wins Top Partner Award As Enterprise Networking Credentials Gain Recognition",
+      "summary": "Comcast (NasdaqGS:CMCSA) unit Comcast Business has been named Cisco's Global Service Provider Partner of the Year. The Cisco award highlights Comcast Business's role in delivering managed services and secure networking solutions for enterprise clients worldwide. Independent analysts have also recognized Comcast Business for leadership in managed services and secure networking offerings. The new Cisco partnership award and analyst recognition deserve attention alongside other findings on...",
       "publisher": "Simply Wall St.",
-      "published_utc": "2026-12-07T20:12:50Z",
-      "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-ai-security-201250675.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-ai-security-201250675.html",
+      "published_utc": "2026-12-09T04:26:59Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/comcast-cmcsa-wins-top-partner-042659827.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/comcast-cmcsa-wins-top-partner-042659827.html",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/c115d76cef33d3100db0563340536c81.jpg"
+    },
+    {
+      "title": "Is Cisco Systems (CSCO) Fully Priced After Its AI Push?",
+      "summary": "Cisco Systems has ridden a strong run in recent years, and with the stock around US$117 the key issue for you is whether that price still lines up with the cash the business can generate over time. Over the past 3 years, Cisco Systems has delivered a 155.9% share price return, which puts a lot of weight on whether the current valuation is fully supported by its cash flows. Recent AI and security initiatives, including the launch of projects like Shirudo with OpenAI and the rollout of Splunk...",
+      "publisher": "Simply Wall St.",
+      "published_utc": "2026-12-09T01:34:39Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-fully-priced-013439273.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-fully-priced-013439273.html",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
     },
     {
-      "title": "How the NSA and AI Panic Are Creating a Rally for Cisco Stock Today",
-      "summary": "Concerns about AI-driven threats and existing encryption standards are driving Cisco Systems shares higher. But is CSCO stock out of steam heading into 2027? Let’s find out!",
-      "publisher": "Barchart",
-      "published_utc": "2026-12-07T19:32:50Z",
-      "url": "https://www.barchart.com/story/news/9174204/how-the-nsa-and-ai-panic-are-creating-a-rally-for-cisco-stock-today",
-      "yahoo_url": "https://finance.yahoo.com/technology/articles/nsa-ai-panic-creating-rally-193250381.html",
-      "thumbnail": "https://media.zenfs.com/en/barchart_com_477/bec27416fdbe79bd1eb29e2bdbc3efb1.jpg_up.jpg"
+      "title": "Cisco Systems Sees $9 Billion in AI Revenue as Network Refresh Opportunity Grows",
+      "summary": "Cisco Systems (NASDAQ:CSCO) sees a multiyear networking investment cycle ahead as hyperscale customers, governments and enterprises expand their artificial intelligence infrastructure, Chief Financial Officer Mark Patterson said at a Wells Fargo event. Patterson said Cisco’s updated forecast calls",
+      "publisher": "MarketBeat",
+      "published_utc": "2026-12-09T00:12:45Z",
+      "url": "https://www.marketbeat.com/instant-alerts/event-cisco-systems-sees-9-billion-in-ai-revenue-as-network-refresh-opportunity-grows-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-sees-9-billion-001245194.html",
+      "thumbnail": "https://media.zenfs.com/en/marketbeat_955/200f6fa2b9d37a1e1c5ca96292153a58.jpg_up.jpg"
     },
     {
-      "title": "Cisco Has Raised Its Dividend 62% Since 2017. Here’s What $1,000 Invested Then Would Be Worth Today",
-      "summary": "Wall Street long filed Cisco under boring, yet AI networking demand is rewriting that story. A decade of reinvested dividends tells a surprising tale, but the ride included a brutal 2022 and a catch that income seekers should weigh first.",
-      "publisher": "24/7 Wall St.",
-      "published_utc": "2026-12-07T18:47:15Z",
-      "url": "https://247wallst.com/investing/2026/12/07/cisco-has-raised-its-dividend-62-since-2017-heres-what-1000-invested-then-would-be-worth-today/",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-raised-dividend-62-since-184715446.html",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/884668e38676c7a8fe4d9db3e6fd49c2"
+      "title": "Dow Jones Networking Giant Cisco Systems, CrowdStrike Near Buy Points",
+      "summary": "Dow Jones networking giant Cisco Systems, along with CrowdStrike stock, Lionsgate and Toast, are among the stocks to watch.",
+      "publisher": "Investor's Business Daily",
+      "published_utc": "2026-12-08T18:26:23Z",
+      "url": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-cisco-stock-csco-crowdstrike-stock-crwd/?src=A00220&yptr=yahoo",
+      "yahoo_url": null,
+      "thumbnail": "https://media.zenfs.com/en/ibd.com/862e5af058ede897df7578d204b599c7.jpg_up.jpg"
     }
   ]
 }
