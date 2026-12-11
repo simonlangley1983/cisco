@@ -1,9 +1,27 @@
 {
-  "generated_utc": "2026-12-10T11:15:22.357603Z",
+  "generated_utc": "2026-12-11T12:00:12.589968Z",
   "symbol": "CSCO",
   "company": "Cisco",
   "article_count": 4,
   "articles": [
+    {
+      "title": "Cisco (CSCO) Must Patch Actively Exploited Email Gateway Flaw Under CISA Order",
+      "summary": "Cisco Systems (NasdaqGS: CSCO) products are under scrutiny after CISA ordered urgent fixes to Cisco Secure Email Gateway used by US federal agencies. The CISA directive requires federal civilian agencies to apply patches for the actively exploited vulnerability on an accelerated timetable. CISA framed the order as a response to real-world exploitation of Cisco Secure Email Gateway within government and enterprise environments. The CISA order for rapid patching of Cisco Secure Email Gateway...",
+      "publisher": "Simply Wall St.",
+      "published_utc": "2026-12-10T14:15:38Z",
+      "url": "https://finance.yahoo.com/technology/articles/cisco-csco-must-patch-actively-141538010.html",
+      "yahoo_url": "https://finance.yahoo.com/technology/articles/cisco-csco-must-patch-actively-141538010.html",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
+    },
+    {
+      "title": "Cisco Soars 19% in a Week as the NSA Pushes Post-Quantum Encryption: “Time to Accelerate, Not Pause,” Cisco Says",
+      "summary": "Key TakeawaysCisco stock is up 19% in the past week after the NSA told national security systems to speed up their move to post-quantum encryption. That upgrade runs through routers, switches and firewalls, and Palo Alto Networks and Fortinet rose on the same push.",
+      "publisher": "TIKR",
+      "published_utc": "2026-12-10T12:58:55Z",
+      "url": "https://www.tikr.com/blog/cisco-soars-19-in-a-week-as-the-nsa-pushes-post-quantum-encryption-time-to-accelerate-not-pause-cisco-says?ref=yahoofinance&tlnk=yf-261210-35864947",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-soars-19-week-nsa-125855643.html",
+      "thumbnail": "https://media.zenfs.com/en/tikr_258/3d7aaca81b4c810a3584f930efb1fc35"
+    },
     {
       "title": "Best Income Stocks to Buy for December 10th",
       "summary": "TPR and CSCO made it to the Zacks Rank #1 (Strong Buy) income stocks list on December 10th, 2026.",
@@ -21,24 +39,6 @@
       "url": "https://www.marketbeat.com/instant-alerts/event-cisco-systems-sees-no-ai-spending-slowdown-as-hyperscale-revenue-guidance-hits-9-billion-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance",
       "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-sees-no-ai-231209080.html",
       "thumbnail": "https://media.zenfs.com/en/marketbeat_955/200f6fa2b9d37a1e1c5ca96292153a58.jpg_up.jpg"
-    },
-    {
-      "title": "What Was Cisco Telling You Before Its Stock Ran?",
-      "summary": "Over the year from December 5, 2025 to December 8, 2026, Cisco Systems shares returned about 53% counting dividends, while the S&P 500 returned about 7%. The shares had already gained about 20% in the six months before that, from June 6 to December 5, 2025. The rise turned out to be about Cisco's networking gear and the AI spending behind it. If you missed it, the question is whether that was visible early, and whether it still is.",
-      "publisher": "Trefis",
-      "published_utc": "2026-12-09T12:25:31Z",
-      "url": "https://www.trefis.com/stock/csco/articles/632431/what-was-cisco-telling-you-before-its-stock-ran-2/2026-12-09",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-telling-stock-ran-122531699.html",
-      "thumbnail": null
-    },
-    {
-      "title": "Comcast (CMCSA) Wins Top Partner Award As Enterprise Networking Credentials Gain Recognition",
-      "summary": "Comcast (NasdaqGS:CMCSA) unit Comcast Business has been named Cisco's Global Service Provider Partner of the Year. The Cisco award highlights Comcast Business's role in delivering managed services and secure networking solutions for enterprise clients worldwide. Independent analysts have also recognized Comcast Business for leadership in managed services and secure networking offerings. The new Cisco partnership award and analyst recognition deserve attention alongside other findings on...",
-      "publisher": "Simply Wall St.",
-      "published_utc": "2026-12-09T04:26:59Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/comcast-cmcsa-wins-top-partner-042659827.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/comcast-cmcsa-wins-top-partner-042659827.html",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/c115d76cef33d3100db0563340536c81.jpg"
     }
   ]
 }
