@@ -1,44 +1,17 @@
 {
-  "generated_utc": "2026-12-11T12:00:12.589968Z",
+  "generated_utc": "2026-12-12T12:18:13.511913Z",
   "symbol": "CSCO",
   "company": "Cisco",
-  "article_count": 4,
+  "article_count": 1,
   "articles": [
     {
-      "title": "Cisco (CSCO) Must Patch Actively Exploited Email Gateway Flaw Under CISA Order",
-      "summary": "Cisco Systems (NasdaqGS: CSCO) products are under scrutiny after CISA ordered urgent fixes to Cisco Secure Email Gateway used by US federal agencies. The CISA directive requires federal civilian agencies to apply patches for the actively exploited vulnerability on an accelerated timetable. CISA framed the order as a response to real-world exploitation of Cisco Secure Email Gateway within government and enterprise environments. The CISA order for rapid patching of Cisco Secure Email Gateway...",
-      "publisher": "Simply Wall St.",
-      "published_utc": "2026-12-10T14:15:38Z",
-      "url": "https://finance.yahoo.com/technology/articles/cisco-csco-must-patch-actively-141538010.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/articles/cisco-csco-must-patch-actively-141538010.html",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
-    },
-    {
-      "title": "Cisco Soars 19% in a Week as the NSA Pushes Post-Quantum Encryption: “Time to Accelerate, Not Pause,” Cisco Says",
-      "summary": "Key TakeawaysCisco stock is up 19% in the past week after the NSA told national security systems to speed up their move to post-quantum encryption. That upgrade runs through routers, switches and firewalls, and Palo Alto Networks and Fortinet rose on the same push.",
-      "publisher": "TIKR",
-      "published_utc": "2026-12-10T12:58:55Z",
-      "url": "https://www.tikr.com/blog/cisco-soars-19-in-a-week-as-the-nsa-pushes-post-quantum-encryption-time-to-accelerate-not-pause-cisco-says?ref=yahoofinance&tlnk=yf-261210-35864947",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-soars-19-week-nsa-125855643.html",
-      "thumbnail": "https://media.zenfs.com/en/tikr_258/3d7aaca81b4c810a3584f930efb1fc35"
-    },
-    {
-      "title": "Best Income Stocks to Buy for December 10th",
-      "summary": "TPR and CSCO made it to the Zacks Rank #1 (Strong Buy) income stocks list on December 10th, 2026.",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-10T06:31:00Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/best-income-stocks-buy-december-063100743.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/best-income-stocks-buy-december-063100743.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/dadef87639caab46ed2d1acfa091f6db.jpg_up.jpg"
-    },
-    {
-      "title": "Cisco Systems Sees No AI Spending Slowdown as Hyperscale Revenue Guidance Hits $9 Billion",
-      "summary": "Cisco Systems (NASDAQ:CSCO) is seeing no signs of a slowdown in hyperscale artificial intelligence spending, Chief Financial Officer Mark Patterson said, even as investors question the durability of data center investment and the effect of the business on margins. Speaking with Barclays analyst Tim",
-      "publisher": "MarketBeat",
-      "published_utc": "2026-12-09T23:12:09Z",
-      "url": "https://www.marketbeat.com/instant-alerts/event-cisco-systems-sees-no-ai-spending-slowdown-as-hyperscale-revenue-guidance-hits-9-billion-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-sees-no-ai-231209080.html",
-      "thumbnail": "https://media.zenfs.com/en/marketbeat_955/200f6fa2b9d37a1e1c5ca96292153a58.jpg_up.jpg"
+      "title": "Where Could Cisco Stock Be A Year From Now?",
+      "summary": "Today's big story: Why Love The Yo-Yo Economy.",
+      "publisher": "Trefis",
+      "published_utc": "2026-12-11T12:30:26Z",
+      "url": "https://www.trefis.com/stock/csco/articles/634062/where-could-cisco-stock-be-a-year-from-now/2026-12-11",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/where-could-cisco-stock-now-123026179.html",
+      "thumbnail": null
     }
   ]
 }
