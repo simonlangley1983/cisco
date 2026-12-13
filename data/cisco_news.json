@@ -1,17 +1,35 @@
 {
-  "generated_utc": "2026-12-12T12:18:13.511913Z",
+  "generated_utc": "2026-12-13T09:59:07.590724Z",
   "symbol": "CSCO",
   "company": "Cisco",
-  "article_count": 1,
+  "article_count": 3,
   "articles": [
     {
-      "title": "Where Could Cisco Stock Be A Year From Now?",
-      "summary": "Today's big story: Why Love The Yo-Yo Economy.",
-      "publisher": "Trefis",
-      "published_utc": "2026-12-11T12:30:26Z",
-      "url": "https://www.trefis.com/stock/csco/articles/634062/where-could-cisco-stock-be-a-year-from-now/2026-12-11",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/where-could-cisco-stock-now-123026179.html",
-      "thumbnail": null
+      "title": "‘The Majority of AI Companies Will Fail,’ Former Cisco CEO John Chambers Just Said. He Ran It Through the Dot-Com Crash. Here’s What the Wilder Market He Expects Means for a 65-Year-Old With $1 Million",
+      "summary": "Former Cisco CEO John Chambers says most AI companies will fail and this year's market swings will look calm next to next year's. Here is what a wilder market means for a 65-year-old with $1 million.",
+      "publisher": "24/7 Wall St.",
+      "published_utc": "2026-12-13T01:17:00Z",
+      "url": "https://247wallst.com/investing/2026/12/12/the-majority-of-ai-companies-will-fail-former-cisco-ceo-john-chambers-just-said-he-ran-it-through-the-dot-com-crash-heres-what-the-wilder-market-he-expects-means-for-a-65-year-old-with-1-mil/",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/majority-ai-companies-fail-former-011700111.html",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/258eba1c0ab702874a9bc2ba1ba2b96f.jpg"
+    },
+    {
+      "title": "AI Agents Will “Do 95% of the Code Writing,” Says MongoDB’s CEO. Software Payrolls Should Shrink Fast",
+      "summary": "Key TakeawaysMongoDB CEO Dev Ittycheria predicted that AI agents will do 95% of code writing in 2027, a higher figure than the 70% Cisco’s CFO expects for Cisco’s own code. If agents write most of the code, software companies can grow without adding engineers.",
+      "publisher": "TIKR",
+      "published_utc": "2026-12-12T15:23:24Z",
+      "url": "https://www.tikr.com/blog/ai-agents-will-do-95-of-the-code-writing-says-mongodbs-ceo-software-payrolls-should-shrink-fast?ref=yahoofinance&tlnk=yf-261212-42q5qh6v",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/ai-agents-95-code-writing-152324416.html",
+      "thumbnail": "https://media.zenfs.com/en/tikr_258/1d97ac8401f08af2e6742d569f6782e7"
+    },
+    {
+      "title": "Nvidia Scandal Puts Cisco Stock And AI Security Shares In Focus",
+      "summary": "AI hardware exports to China are suddenly under a harsh spotlight, and the Nvidia-Megaspeed scandal has turned a technical compliance issue into a front-page story. That kind of shock can reroute capital flows quickly, creating fresh openings for some companies and new headaches for others. This piece walks through three stocks exposed to this news and explains why each might deserve a closer look on your watchlist right now. The stocks below are only a starter set, and the full screen...",
+      "publisher": "Simply Wall St.",
+      "published_utc": "2026-12-12T13:09:07Z",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-scandal-puts-cisco-stock-130907789.html",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/nvidia-scandal-puts-cisco-stock-130907789.html",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/635c45e47b5fcaf3e73667b1bbb826a4.jpg"
     }
   ]
 }
