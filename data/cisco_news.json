@@ -1,44 +1,71 @@
 {
-  "generated_utc": "2026-12-14T10:41:28.557681Z",
+  "generated_utc": "2026-12-15T16:44:31.496458Z",
   "symbol": "CSCO",
   "company": "Cisco",
-  "article_count": 4,
+  "article_count": 7,
   "articles": [
     {
-      "title": "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over?",
-      "summary": "Key TakeawaysNvidia’s forward P/E hit its five-year low of 8. 7x on Dec.",
-      "publisher": "TIKR",
-      "published_utc": "2026-12-14T08:36:07Z",
-      "url": "https://www.tikr.com/blog/nvidias-fall-has-already-been-steeper-than-ciscos-dot-com-slide-per-joe-weisenthal-is-the-worst-over?ref=yahoofinance&tlnk=yf-261214-g94hqmpp",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-fall-already-steeper-cisco-083607986.html",
-      "thumbnail": "https://media.zenfs.com/en/tikr_258/d1874d1292c07d9c573f63a1e787d5c1"
+      "title": "Wall Street Bulls Look Optimistic About Cisco (CSCO): Should You Buy?",
+      "summary": "According to the average brokerage recommendation (ABR), one should invest in Cisco (CSCO). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?",
+      "publisher": "Zacks",
+      "published_utc": "2026-12-15T13:30:04Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133004327.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133004327.html",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/1a018a29aef5adbf5b4319f32058e209.jpg_up.jpg"
     },
     {
-      "title": "‘The Majority of AI Companies Will Fail,’ Former Cisco CEO John Chambers Just Said. He Ran It Through the Dot-Com Crash. Here’s What the Wilder Market He Expects Means for a 65-Year-Old With $1 Million",
-      "summary": "Former Cisco CEO John Chambers says most AI companies will fail and this year's market swings will look calm next to next year's. Here is what a wilder market means for a 65-year-old with $1 million.",
+      "title": "These 3 Cloud Stocks to Buy That Could Deliver Massive Gains in 2027",
+      "summary": "CRWD, CSCO and ANET are poised to capitalize on the AI boom, strong demand for data centers and accelerating networking investments in 2027.",
+      "publisher": "Zacks",
+      "published_utc": "2026-12-15T13:22:00Z",
+      "url": "https://finance.yahoo.com/technology/articles/3-cloud-stocks-buy-could-132200292.html",
+      "yahoo_url": "https://finance.yahoo.com/technology/articles/3-cloud-stocks-buy-could-132200292.html",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/d2c4e75532d5286fce198ce9e873d8d8.jpg_up.jpg"
+    },
+    {
+      "title": "Wall Street Is Comparing Nvidia to Cisco, but What Does Its Own History Tells Us?",
+      "summary": "Wall Street keeps calling Nvidia the next Cisco as the stock craters. But the chipmaker has already survived three brutal collapses, and each one hinged on a single question that decides how this one ends.",
       "publisher": "24/7 Wall St.",
-      "published_utc": "2026-12-13T01:17:00Z",
-      "url": "https://247wallst.com/investing/2026/12/12/the-majority-of-ai-companies-will-fail-former-cisco-ceo-john-chambers-just-said-he-ran-it-through-the-dot-com-crash-heres-what-the-wilder-market-he-expects-means-for-a-65-year-old-with-1-mil/",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/majority-ai-companies-fail-former-011700111.html",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/258eba1c0ab702874a9bc2ba1ba2b96f.jpg"
+      "published_utc": "2026-12-15T12:48:39Z",
+      "url": "https://247wallst.com/investing/2026/12/15/wall-street-is-comparing-nvidia-to-cisco-but-what-does-its-own-history-tells-us/",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-comparing-nvidia-cisco-124839962.html",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/daf2ffae90ef0ac865acdecd26c5cd6a.jpg"
     },
     {
-      "title": "AI Agents Will “Do 95% of the Code Writing,” Says MongoDB’s CEO. Software Payrolls Should Shrink Fast",
-      "summary": "Key TakeawaysMongoDB CEO Dev Ittycheria predicted that AI agents will do 95% of code writing in 2027, a higher figure than the 70% Cisco’s CFO expects for Cisco’s own code. If agents write most of the code, software companies can grow without adding engineers.",
+      "title": "Cisco Just Gained 24% in a Month While the S&P 500 Fell. Is a “Networking Supercycle” Really That Good?",
+      "summary": "Key TakeawaysCisco stock is up 24% in the past month while the S&P 500 fell, as Washington’s push for post-quantum encryption outweighed slower order growth in its record quarter. That push could start a refresh of old network and security hardware, which Palo Alto Networks’ CEO expects across the industry.",
       "publisher": "TIKR",
-      "published_utc": "2026-12-12T15:23:24Z",
-      "url": "https://www.tikr.com/blog/ai-agents-will-do-95-of-the-code-writing-says-mongodbs-ceo-software-payrolls-should-shrink-fast?ref=yahoofinance&tlnk=yf-261212-42q5qh6v",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/ai-agents-95-code-writing-152324416.html",
-      "thumbnail": "https://media.zenfs.com/en/tikr_258/1d97ac8401f08af2e6742d569f6782e7"
+      "published_utc": "2026-12-15T12:19:44Z",
+      "url": "https://www.tikr.com/blog/cisco-just-gained-24-in-a-month-while-the-sp-500-fell-is-a-networking-supercycle-really-that-good?ref=yahoofinance&tlnk=yf-261215-6p245wq9",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-just-gained-24-month-121944793.html",
+      "thumbnail": "https://media.zenfs.com/en/tikr_258/465d8a86312522e8b5547480c57c6253"
     },
     {
-      "title": "Nvidia Scandal Puts Cisco Stock And AI Security Shares In Focus",
-      "summary": "AI hardware exports to China are suddenly under a harsh spotlight, and the Nvidia-Megaspeed scandal has turned a technical compliance issue into a front-page story. That kind of shock can reroute capital flows quickly, creating fresh openings for some companies and new headaches for others. This piece walks through three stocks exposed to this news and explains why each might deserve a closer look on your watchlist right now. The stocks below are only a starter set, and the full screen...",
-      "publisher": "Simply Wall St.",
-      "published_utc": "2026-12-12T13:09:07Z",
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-scandal-puts-cisco-stock-130907789.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/nvidia-scandal-puts-cisco-stock-130907789.html",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/635c45e47b5fcaf3e73667b1bbb826a4.jpg"
+      "title": "Does Cisco Stock's Big Run Change What You Own?",
+      "summary": "Cisco Systems stock has gained about 54% since March 19, while the S&P 500 returned about 7%. Cisco raised its yearly sales forecast in May and again on November 12, and both times it also raised what it expects to sell the biggest cloud companies for AI. If you own the shares, or nearly bought them, you'll want to know how much of the company has really changed.",
+      "publisher": "Trefis",
+      "published_utc": "2026-12-15T11:56:15Z",
+      "url": "https://www.trefis.com/stock/csco/articles/634899/does-cisco-stock-s-big-run-change-what-you-own/2026-12-15",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/does-cisco-stocks-big-run-115615482.html",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/b288d77e014e4136d617a2c8360690cc.jpg"
+    },
+    {
+      "title": "Cisco Beat Its Dot-com Bubble High in 2026. Here's Why the Stock Is Still a Buying Opportunity.",
+      "summary": "Cisco's rally over the past couple of years has a lot of fundamental strength behind it that points to a promising 2027.",
+      "publisher": "Motley Fool",
+      "published_utc": "2026-12-15T09:44:01Z",
+      "url": "https://www.fool.com/investing/2026/12/15/cisco-beat-its-dot-com-bubble-high-in-2026-here-s-why-the-stock-is-still-a-buying-opportunity/",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-beat-dot-com-bubble-094401000.html",
+      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/c02cb221fdabe2921fd2b437f12b6774.jpg"
+    },
+    {
+      "title": "Cisco Systems Sees $100 Billion Refresh Opportunity as AI and Security Drive Network Upgrades",
+      "summary": "Cisco Systems (NASDAQ:CSCO) sees a multiyear opportunity to modernize campus networks as aging equipment, artificial intelligence workloads and security concerns prompt customers to reconsider their infrastructure, an executive said during a company technology discussion. Michael Dickman, senior vi",
+      "publisher": "MarketBeat",
+      "published_utc": "2026-12-14T19:12:21Z",
+      "url": "https://www.marketbeat.com/instant-alerts/event-cisco-systems-sees-100-billion-refresh-opportunity-as-ai-and-security-drive-network-upgrades-2026-12-14/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "yahoo_url": "https://finance.yahoo.com/technology/articles/cisco-systems-sees-100-billion-191221404.html",
+      "thumbnail": "https://media.zenfs.com/en/marketbeat_955/200f6fa2b9d37a1e1c5ca96292153a58.jpg_up.jpg"
     }
   ]
 }
