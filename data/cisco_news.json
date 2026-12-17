@@ -1,9 +1,54 @@
 {
-  "generated_utc": "2026-12-16T10:11:25.292232Z",
+  "generated_utc": "2026-12-17T03:13:29.197624Z",
   "symbol": "CSCO",
   "company": "Cisco",
-  "article_count": 7,
+  "article_count": 6,
   "articles": [
+    {
+      "title": "Half of all AI companies could fail in the next 5 years, former Cisco CEO warns",
+      "summary": "Embattled Nvidia isn't the tech company former Cisco CEO John Chambers is worried about.",
+      "publisher": "Yahoo Finance",
+      "published_utc": "2026-12-16T17:41:37Z",
+      "url": "https://finance.yahoo.com/technology/article/half-of-all-ai-companies-could-fail-in-the-next-5-years-former-cisco-ceo-warns-174137394.html",
+      "yahoo_url": "https://finance.yahoo.com/technology/article/half-of-all-ai-companies-could-fail-in-the-next-5-years-former-cisco-ceo-warns-174137394.html",
+      "thumbnail": "https://d29szjachogqwa.cloudfront.net/images/2026-12/304bda9f-26e1-40c9-b453-5d6b9bcaf134"
+    },
+    {
+      "title": "Cisco Stock Is Making a Comeback Few Expected",
+      "summary": "Cisco spent a decade as the sleepy dividend stock, then record growth and an AI bet started rewriting the story. One earnings-day selloff and a recession warning from its own former CEO complicate whether the rally can last.",
+      "publisher": "24/7 Wall St.",
+      "published_utc": "2026-12-16T18:43:56Z",
+      "url": "https://247wallst.com/investing/2026/12/16/cisco-stock-is-making-a-comeback-few-expected/",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-making-comeback-few-184356325.html",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/930c885ec0fb49664fddb04f2625896a.jpg"
+    },
+    {
+      "title": "3 Tech Stocks That Combine Solid Growth and High Dividends",
+      "summary": "Cisco, Oracle, and Texas Instruments have attributes that will appeal to both income investors and growth investors.",
+      "publisher": "Motley Fool",
+      "published_utc": "2026-12-16T15:42:02Z",
+      "url": "https://www.fool.com/investing/2026/12/16/3-tech-stocks-that-combine-solid-growth-and-high-dividends/",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/3-tech-stocks-combine-solid-154202338.html",
+      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/62951321d4d524cee750968b6ea23a2e.jpg"
+    },
+    {
+      "title": "Could the next stage of the AI boom see new leadership step up to the plate?",
+      "summary": "JC2 Ventures founder and CEO John Chambers sits down with Yahoo Finance Executive Editor Brian Sozzi for a discussion about how he envisions the next phase of the AI boom playing out: possible new leadership and growth in AI productivity.\n\nChambers previously served as the executive chairman and CEO of Cisco Systems (CSCO).",
+      "publisher": "Yahoo Finance Video",
+      "published_utc": "2026-12-16T15:25:29Z",
+      "url": "https://finance.yahoo.com/video/could-the-next-stage-of-the-ai-boom-see-new-leadership-step-up-to-the-plate-152529523.html",
+      "yahoo_url": "https://finance.yahoo.com/video/could-the-next-stage-of-the-ai-boom-see-new-leadership-step-up-to-the-plate-152529523.html",
+      "thumbnail": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/video-frame-1797434554271_6156.jpg_4f7f2a9c1d53360e1c90e8623dd10a4fe58bb8ef2834cfdcc594ab0a6ba1b097.jpg"
+    },
+    {
+      "title": "Cisco vs. Dell: A $9 Billion AI Target Against a Value Play",
+      "summary": "Cisco earns more than twice Dell's profit, but Dell trades at half the valuation. Here's how the two AI stocks compare, and which one fits you.",
+      "publisher": "Barchart",
+      "published_utc": "2026-12-16T10:23:52Z",
+      "url": "https://www.barchart.com/story/news/9305806/cisco-vs-dell-a-9-billion-ai-target-against-a-value-play",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-vs-dell-9-billion-102352389.html",
+      "thumbnail": "https://media.zenfs.com/en/barchart_com_477/bec27416fdbe79bd1eb29e2bdbc3efb1.jpg_up.jpg"
+    },
     {
       "title": "What Is Cisco Systems (CSCO) Signaling With Its $9 Million Agentic AI Push?",
       "summary": "Cisco Systems (NasdaqGS:CSCO) launched a US$9m Agentic AI research consortium led by Turing Award winner Dr. Richard Sutton. Dr. Sutton has been appointed Cisco's Chief AI Advisor, formalising his role in guiding the group's long term AI research agenda. Cisco highlighted an expanded role in the Open Secure AI Alliance, working on cross industry standards for secure AI development. The Agentic AI consortium and Cisco's role in the Open Secure AI Alliance sit alongside other long running...",
@@ -12,60 +57,6 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-signaling-9-210956428.html",
       "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-signaling-9-210956428.html",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
-    },
-    {
-      "title": "Morgan Stanley Spots Major Growth Opportunity Beyond AI",
-      "summary": "Cisco's growth story extends well beyond the data center.",
-      "publisher": "GuruFocus.com",
-      "published_utc": "2026-12-15T18:30:19Z",
-      "url": "https://finance.yahoo.com/technology/articles/morgan-stanley-spots-major-growth-183019678.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/articles/morgan-stanley-spots-major-growth-183019678.html",
-      "thumbnail": null
-    },
-    {
-      "title": "CSCO is Overvalued at 20.79X P/E: Should You Still Buy the Stock?",
-      "summary": "Cisco's accelerating AI infrastructure demand, growing Silicon One adoption and a $100 billion-plus networking refresh opportunity justify its premium valuation.",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-15T17:32:00Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/csco-overvalued-20-79x-p-173200352.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/csco-overvalued-20-79x-p-173200352.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/77a053cf2d2dc44c2e658d9c7a167193.jpg_up.jpg"
-    },
-    {
-      "title": "Cisco, Exxon, Apple: What America's Most Valuable Companies Since 2000 Teach S&P 500 Investors",
-      "summary": "Today's market giants look unbeatable, but history suggests the list of leaders could look very different within a decade.",
-      "publisher": "Motley Fool",
-      "published_utc": "2026-12-15T17:20:02Z",
-      "url": "https://www.fool.com/investing/2026/12/15/cisco-exxon-apple-what-americas-most-valuable-companies-since-2000-teach-s-and-p-500-investors/",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-exxon-apple-americas-most-172002968.html",
-      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/65b1ab38cae9e9570ff1ae7506c3be2b.jpg"
-    },
-    {
-      "title": "Wall Street Bulls Look Optimistic About Cisco (CSCO): Should You Buy?",
-      "summary": "According to the average brokerage recommendation (ABR), one should invest in Cisco (CSCO). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-15T13:30:04Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133004327.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133004327.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/1a018a29aef5adbf5b4319f32058e209.jpg_up.jpg"
-    },
-    {
-      "title": "These 3 Cloud Stocks to Buy That Could Deliver Massive Gains in 2027",
-      "summary": "CRWD, CSCO and ANET are poised to capitalize on the AI boom, strong demand for data centers and accelerating networking investments in 2027.",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-15T13:22:00Z",
-      "url": "https://finance.yahoo.com/technology/articles/3-cloud-stocks-buy-could-132200292.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/articles/3-cloud-stocks-buy-could-132200292.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/d2c4e75532d5286fce198ce9e873d8d8.jpg_up.jpg"
-    },
-    {
-      "title": "Wall Street Is Comparing Nvidia to Cisco, but What Does Its Own History Tells Us?",
-      "summary": "Wall Street keeps calling Nvidia the next Cisco as the stock craters. But the chipmaker has already survived three brutal collapses, and each one hinged on a single question that decides how this one ends.",
-      "publisher": "24/7 Wall St.",
-      "published_utc": "2026-12-15T12:48:39Z",
-      "url": "https://247wallst.com/investing/2026/12/15/wall-street-is-comparing-nvidia-to-cisco-but-what-does-its-own-history-tells-us/",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-comparing-nvidia-cisco-124839962.html",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/daf2ffae90ef0ac865acdecd26c5cd6a.jpg"
     }
   ]
 }
