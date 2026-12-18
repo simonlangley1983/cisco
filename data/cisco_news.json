@@ -1,9 +1,27 @@
 {
-  "generated_utc": "2026-12-18T02:14:14.878930Z",
+  "generated_utc": "2026-12-18T16:58:23.743707Z",
   "symbol": "CSCO",
   "company": "Cisco",
-  "article_count": 2,
+  "article_count": 3,
   "articles": [
+    {
+      "title": "Is Cisco Stock A Buy Today At This Price?",
+      "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+      "publisher": "Trefis",
+      "published_utc": "2026-12-18T15:01:08Z",
+      "url": "https://www.trefis.com/stock/csco/articles/636720/is-cisco-stock-a-buy-today-at-this-price/2026-12-18",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-buy-today-price-150108518.html",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/968daa31dab7528e4d77a8e593ea49a5.jpg"
+    },
+    {
+      "title": "Strength Seen in Cisco (CSCO): Can Its 4.2% Jump Turn into More Strength?",
+      "summary": "Cisco (CSCO) saw its shares surge in the last session with trading volume being higher than average. The latest trend in earnings estimate revisions may not translate into further price increase in the near term.",
+      "publisher": "Zacks",
+      "published_utc": "2026-12-18T11:31:00Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/strength-seen-cisco-csco-4-113100503.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/strength-seen-cisco-csco-4-113100503.html",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/f541c90e0d995722d10914cb76a7c653.jpg_up.jpg"
+    },
     {
       "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
       "summary": "Jeetu Patel, Cisco (CSCO) President and Chief Product Officer, joins Yahoo Finance's Deirdre Bosa to break down Nvidia's (NVDA) new revenue-sharing model, arguing it is a smart way to ease data center financing worries and avoid depressing compute prices.",
@@ -12,15 +30,6 @@
       "url": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html",
       "yahoo_url": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html",
       "thumbnail": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/thumbnail-makler00-01-10-16still010_9664.jpg"
-    },
-    {
-      "title": "Ex-Cisco CEO John Chambers Sees Up to 40% Odds of a 2027 Recession",
-      "summary": "A famous AI optimist just made a recession call for the first time, then named three favorite stocks that look pricey if he is right. Can the picks that beat a falling Nasdaq survive the very downturn he fears?",
-      "publisher": "24/7 Wall St.",
-      "published_utc": "2026-12-17T21:32:51Z",
-      "url": "https://247wallst.com/investing/2026/12/17/ex-cisco-ceo-john-chambers-sees-up-to-40-odds-of-a-2027-recession/",
-      "yahoo_url": "https://finance.yahoo.com/economy/policy/articles/ex-cisco-ceo-john-chambers-213251158.html",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/a78f9523c691475a44872e25e64399c4.jpg"
     }
   ]
 }
