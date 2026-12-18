@@ -2,17 +2,22 @@ name: Update Cisco share price data
 
 on:
   workflow_dispatch:
+    inputs:
+      hourly:
+        description: "Run the hourly market check only (skip news and rankings)"
+        type: boolean
+        default: false
   schedule:
-    # Every 15 minutes across US market hours, allowing for DST shifts.
-    # Covers 09:30-16:00 New York time in both summer and winter.
-    - cron: "*/15 13-21 * * 1-5"
+    # Hourly after the 09:30 open. The second check catches delayed or missed runs.
+    - cron: "37,52 9-15 * * 1-5"
+      timezone: "America/New_York"
 
     # Daily late refresh for news/rankings
     - cron: "15 23 * * *"
 
 concurrency:
   group: update-cisco-data
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -25,6 +30,7 @@ jobs:
       - name: Check out repo
         uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref }}
           fetch-depth: 0
           persist-credentials: true
 
@@ -38,35 +44,67 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: Check whether this trading hour needs a price
+        id: market
+        if: inputs.hourly || (github.event_name == 'schedule' && github.event.schedule != '15 23 * * *')
+        run: |
+          python -m pip install "pandas_market_calendars>=5,<6"
+          python - <<'PY'
+          import json
+          import os
+          from datetime import datetime, timedelta
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+
+          import pandas_market_calendars as mcal
+
+          now = datetime.now(ZoneInfo("America/New_York"))
+          today = now.date()
+          sessions = mcal.get_calendar("NASDAQ").schedule(today, today)
+          refresh = False
+          if not sessions.empty:
+              session = sessions.iloc[0]
+              if session.market_open <= now < session.market_close:
+                  hour = timedelta(hours=1)
+                  start = session.market_open + ((now - session.market_open) // hour) * hour
+                  meta = json.loads(Path("data/cisco_daily.json").read_text())["meta"]
+                  updated = datetime.fromisoformat(meta["generated_utc"])
+                  refresh = meta["last_date"] != today.isoformat() or updated < start
+
+          print(f"New York time {now}, refresh needed = {refresh}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              print(f"refresh={str(refresh).lower()}", file=output)
+          PY
+
       - name: Build Cisco JSON
+        if: steps.market.outputs.refresh != 'false'
         run: |
           python scripts/build_cisco_json.py
 
       - name: Generate Cisco news
-        if: github.event.schedule == '15 23 * * *' || github.event_name == 'workflow_dispatch'
+        if: steps.market.outcome == 'skipped'
         run: |
           python scripts/generate_news.py
 
       - name: Update Cisco market cap rank
-        if: github.event.schedule == '15 23 * * *' || github.event_name == 'workflow_dispatch'
+        if: steps.market.outcome == 'skipped'
         run: |
           python scripts/generate_market_cap_rank.py
 
-      - name: Show key outputs
+      - name: Check trading day before publishing the hourly price
+        if: steps.market.outputs.refresh == 'true'
         run: |
-          echo "---- cisco_daily.json ----"
-          cat data/cisco_daily.json || true
-          echo "---- cisco_news.json ----"
-          cat data/cisco_news.json || true
-          echo "---- git status ----"
-          git status --porcelain
+          today=$(TZ=America/New_York date +%F)
+          jq -e --arg today "$today" '.records[-1] | .date == $today and (.close | type == "number")' data/cisco_daily.json
 
       - name: Commit and push changes
+        if: steps.market.outputs.refresh != 'false'
         run: |
           set -e
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
 
+          jq '{generated: .meta.generated_utc, latest: .records[-1]}' data/cisco_daily.json
           git add data/cisco_daily.json data/cisco_news.json
 
           if git diff --cached --quiet; then
