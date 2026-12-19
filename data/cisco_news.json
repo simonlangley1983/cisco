@@ -1,9 +1,27 @@
 {
-  "generated_utc": "2026-12-18T16:58:23.743707Z",
+  "generated_utc": "2026-12-19T02:04:14.482622Z",
   "symbol": "CSCO",
   "company": "Cisco",
   "article_count": 3,
   "articles": [
+    {
+      "title": "Cisco Systems (CSCO) Warns Of Active Exploitation Of A CVSS 10 Firewall Flaw",
+      "summary": "Cisco Systems (NasdaqGS: CSCO) disclosed a maximum severity CVSS 10.0 flaw in Secure Firewall ASA and FTD software now under active attack. The vulnerability enables remote code execution without authentication on devices running IKEv2 remote access VPN client or SSL VPN features. Cisco reported no workaround for affected appliances and instructed customers to apply immediate software upgrades to limit exposure. This active exploitation of Cisco Secure Firewall software runs alongside...",
+      "publisher": "Simply Wall St.",
+      "published_utc": "2026-12-18T23:15:30Z",
+      "url": "https://finance.yahoo.com/technology/articles/cisco-systems-csco-warns-active-231530692.html",
+      "yahoo_url": "https://finance.yahoo.com/technology/articles/cisco-systems-csco-warns-active-231530692.html",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
+    },
+    {
+      "title": "How Investors Are Reacting To Cisco Stock AI Infrastructure Demand",
+      "summary": "Cisco Systems filed a US$31.99m shelf registration for 266,226 common shares tied to an ESOP offering and deepened its AI focus by appointing Turing Award winner Dr. Richard Sutton as Chief AI Advisor while funding a CAD 9m agentic AI research consortium with the University of Alberta and Amii. The combination of ESOP related equity, a new AI leadership role, and the CUACAR consortium points to Cisco using both talent and long term research partnerships to align employees, academic labs, and...",
+      "publisher": "Simply Wall St.",
+      "published_utc": "2026-12-18T22:10:01Z",
+      "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-cisco-stock-ai-221001314.html",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-cisco-stock-ai-221001314.html",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
+    },
     {
       "title": "Is Cisco Stock A Buy Today At This Price?",
       "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
@@ -12,24 +30,6 @@
       "url": "https://www.trefis.com/stock/csco/articles/636720/is-cisco-stock-a-buy-today-at-this-price/2026-12-18",
       "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-buy-today-price-150108518.html",
       "thumbnail": "https://media.zenfs.com/en/trefis_142/968daa31dab7528e4d77a8e593ea49a5.jpg"
-    },
-    {
-      "title": "Strength Seen in Cisco (CSCO): Can Its 4.2% Jump Turn into More Strength?",
-      "summary": "Cisco (CSCO) saw its shares surge in the last session with trading volume being higher than average. The latest trend in earnings estimate revisions may not translate into further price increase in the near term.",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-18T11:31:00Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/strength-seen-cisco-csco-4-113100503.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/strength-seen-cisco-csco-4-113100503.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/f541c90e0d995722d10914cb76a7c653.jpg_up.jpg"
-    },
-    {
-      "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
-      "summary": "Jeetu Patel, Cisco (CSCO) President and Chief Product Officer, joins Yahoo Finance's Deirdre Bosa to break down Nvidia's (NVDA) new revenue-sharing model, arguing it is a smart way to ease data center financing worries and avoid depressing compute prices.",
-      "publisher": "Yahoo Finance Video",
-      "published_utc": "2026-12-17T22:10:08Z",
-      "url": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html",
-      "yahoo_url": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html",
-      "thumbnail": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/thumbnail-makler00-01-10-16still010_9664.jpg"
     }
   ]
 }
