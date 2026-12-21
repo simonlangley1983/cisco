@@ -1,9 +1,36 @@
 {
-  "generated_utc": "2026-12-20T01:52:37.597614Z",
+  "generated_utc": "2026-12-21T02:00:05.269661Z",
   "symbol": "CSCO",
   "company": "Cisco",
-  "article_count": 3,
+  "article_count": 5,
   "articles": [
+    {
+      "title": "Cisco Stock Is Up 70% in 2026 and Just Passed Its Average Price Target",
+      "summary": "Cisco just hit a record close and blew past Wall Street's consensus target, but the rally came with no announcement behind it. One upcoming report will decide whether this peak finally differs from the dot-com one.",
+      "publisher": "24/7 Wall St.",
+      "published_utc": "2026-12-20T17:43:31Z",
+      "url": "https://247wallst.com/investing/2026/12/20/cisco-stock-is-up-70-in-2026-and-just-passed-its-average-price-target/",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-70-2026-just-174331439.html",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/9131f06bb62a81425dcbcbc7fab970dd.jpg"
+    },
+    {
+      "title": "IBM vs. Cisco: One Pays the Bigger Dividend, the Other Has Grown It 69% in 10 Years",
+      "summary": "Two Dow giants offer very different paychecks: one hands you more cash today, the other keeps raising the payout. For retirees who live on dividends, the better pick depends on risks that neither company advertises.",
+      "publisher": "24/7 Wall St.",
+      "published_utc": "2026-12-20T17:07:50Z",
+      "url": "https://247wallst.com/investing/2026/12/20/ibm-vs-cisco-one-pays-the-bigger-dividend-the-other-has-grown-it-69-in-10-years/",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/ibm-vs-cisco-one-pays-170750716.html",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/bb7063731612429f2ef033e276f2e0e1.jpg"
+    },
+    {
+      "title": "Cisco Went “From Zero to $9.3 Billion” in AI Orders in Two Years. GPUs Are “Useless” Without the Network",
+      "summary": "Key TakeawaysCisco took $9. 3 billion of AI infrastructure orders from hyperscalers in fiscal 2026, and it now expects about $9 billion of AI infrastructure revenue in fiscal 2027.",
+      "publisher": "TIKR",
+      "published_utc": "2026-12-20T03:50:25Z",
+      "url": "https://www.tikr.com/blog/cisco-went-from-zero-to-9-3-billion-in-ai-orders-in-two-years-gpus-are-useless-without-the-network?ref=yahoofinance&tlnk=yf-261220-wrh4xq5v",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-went-zero-9-3-035025873.html",
+      "thumbnail": "https://media.zenfs.com/en/tikr_258/46deb3d4e481852a2b31e28b54329386"
+    },
     {
       "title": "Cisco Systems (CSCO) Warns Of Active Exploitation Of A CVSS 10 Firewall Flaw",
       "summary": "Cisco Systems (NasdaqGS: CSCO) disclosed a maximum severity CVSS 10.0 flaw in Secure Firewall ASA and FTD software now under active attack. The vulnerability enables remote code execution without authentication on devices running IKEv2 remote access VPN client or SSL VPN features. Cisco reported no workaround for affected appliances and instructed customers to apply immediate software upgrades to limit exposure. This active exploitation of Cisco Secure Firewall software runs alongside...",
@@ -21,15 +48,6 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-cisco-stock-ai-221001314.html",
       "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-cisco-stock-ai-221001314.html",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
-    },
-    {
-      "title": "Is Cisco Stock A Buy Today At This Price?",
-      "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-      "publisher": "Trefis",
-      "published_utc": "2026-12-18T15:01:08Z",
-      "url": "https://www.trefis.com/stock/csco/articles/636720/is-cisco-stock-a-buy-today-at-this-price/2026-12-18",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-buy-today-price-150108518.html",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/968daa31dab7528e4d77a8e593ea49a5.jpg"
     }
   ]
 }
