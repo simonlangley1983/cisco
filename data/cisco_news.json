@@ -1,9 +1,36 @@
 {
-  "generated_utc": "2026-12-21T02:00:05.269661Z",
+  "generated_utc": "2026-12-22T03:53:18.115579Z",
   "symbol": "CSCO",
   "company": "Cisco",
   "article_count": 5,
   "articles": [
+    {
+      "title": "Cisco Systems (CSCO) Files Shelf Registration, Is The Stock Still Cheap?",
+      "summary": "Cisco Systems (CSCO) has put a small shelf registration in place, covering roughly 266,000 common shares tied to an employee stock ownership plan, giving investors a fresh data point on potential dilution and internal equity use. Cisco Systems’ share price has been on a strong run, with a 44.49% 1 month share price return and 72.24% year to date, while the 3 year total shareholder return of 182.07% points to momentum that has been building over a longer stretch. Spot 54 AI infrastructure...",
+      "publisher": "Simply Wall St.",
+      "published_utc": "2026-12-21T21:09:22Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-files-shelf-210922006.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-files-shelf-210922006.html",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
+    },
+    {
+      "title": "Why Is SpaceX Worth 34 Times Paccar?",
+      "summary": "At Friday’s close SpaceX (SPCX) was worth $1.84 trillion on $32 billion of sales over the last 12 months, about 57 times sales and 34 times the value of truck maker Paccar, which sells about as much. Of four giants worth $500 billion or more that traded above 25 times sales, Cisco, Microsoft and Tesla fell 65% to 89%, while Nvidia grew into its price as its sales rose 14-fold. Analysts expect SpaceX’s sales to reach $165 billion in 2027 and $341 billion in 2028.",
+      "publisher": "Trefis",
+      "published_utc": "2026-12-21T19:50:06Z",
+      "url": "https://www.trefis.com/stock/spcx/articles/636975/why-is-spacex-worth-34-times-paccar/2026-12-21",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/why-spacex-worth-34-times-195006717.html",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/3f5e4f7c690a39d1b825a74902e6148d.jpg"
+    },
+    {
+      "title": "HPE vs. CSCO: Which AI Networking Stock Has an Edge Right Now?",
+      "summary": "Hewlett Packard Enterprise and Cisco Systems are gaining traction in AI networking. Which stock offers more upside?",
+      "publisher": "Zacks",
+      "published_utc": "2026-12-21T14:25:00Z",
+      "url": "https://finance.yahoo.com/technology/ai/articles/hpe-vs-csco-ai-networking-142500013.html",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/hpe-vs-csco-ai-networking-142500013.html",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/53d9a3fd304ab73d580828e5367313eb.jpg_up.jpg"
+    },
     {
       "title": "Cisco Stock Is Up 70% in 2026 and Just Passed Its Average Price Target",
       "summary": "Cisco just hit a record close and blew past Wall Street's consensus target, but the rally came with no announcement behind it. One upcoming report will decide whether this peak finally differs from the dot-com one.",
@@ -21,33 +48,6 @@
       "url": "https://247wallst.com/investing/2026/12/20/ibm-vs-cisco-one-pays-the-bigger-dividend-the-other-has-grown-it-69-in-10-years/",
       "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/ibm-vs-cisco-one-pays-170750716.html",
       "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/bb7063731612429f2ef033e276f2e0e1.jpg"
-    },
-    {
-      "title": "Cisco Went “From Zero to $9.3 Billion” in AI Orders in Two Years. GPUs Are “Useless” Without the Network",
-      "summary": "Key TakeawaysCisco took $9. 3 billion of AI infrastructure orders from hyperscalers in fiscal 2026, and it now expects about $9 billion of AI infrastructure revenue in fiscal 2027.",
-      "publisher": "TIKR",
-      "published_utc": "2026-12-20T03:50:25Z",
-      "url": "https://www.tikr.com/blog/cisco-went-from-zero-to-9-3-billion-in-ai-orders-in-two-years-gpus-are-useless-without-the-network?ref=yahoofinance&tlnk=yf-261220-wrh4xq5v",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-went-zero-9-3-035025873.html",
-      "thumbnail": "https://media.zenfs.com/en/tikr_258/46deb3d4e481852a2b31e28b54329386"
-    },
-    {
-      "title": "Cisco Systems (CSCO) Warns Of Active Exploitation Of A CVSS 10 Firewall Flaw",
-      "summary": "Cisco Systems (NasdaqGS: CSCO) disclosed a maximum severity CVSS 10.0 flaw in Secure Firewall ASA and FTD software now under active attack. The vulnerability enables remote code execution without authentication on devices running IKEv2 remote access VPN client or SSL VPN features. Cisco reported no workaround for affected appliances and instructed customers to apply immediate software upgrades to limit exposure. This active exploitation of Cisco Secure Firewall software runs alongside...",
-      "publisher": "Simply Wall St.",
-      "published_utc": "2026-12-18T23:15:30Z",
-      "url": "https://finance.yahoo.com/technology/articles/cisco-systems-csco-warns-active-231530692.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/articles/cisco-systems-csco-warns-active-231530692.html",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
-    },
-    {
-      "title": "How Investors Are Reacting To Cisco Stock AI Infrastructure Demand",
-      "summary": "Cisco Systems filed a US$31.99m shelf registration for 266,226 common shares tied to an ESOP offering and deepened its AI focus by appointing Turing Award winner Dr. Richard Sutton as Chief AI Advisor while funding a CAD 9m agentic AI research consortium with the University of Alberta and Amii. The combination of ESOP related equity, a new AI leadership role, and the CUACAR consortium points to Cisco using both talent and long term research partnerships to align employees, academic labs, and...",
-      "publisher": "Simply Wall St.",
-      "published_utc": "2026-12-18T22:10:01Z",
-      "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-cisco-stock-ai-221001314.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-cisco-stock-ai-221001314.html",
-      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
     }
   ]
 }
