@@ -1,53 +1,62 @@
 {
-  "generated_utc": "2026-12-22T03:53:18.115579Z",
+  "generated_utc": "2026-12-23T03:18:05.961322Z",
   "symbol": "CSCO",
   "company": "Cisco",
-  "article_count": 5,
+  "article_count": 6,
   "articles": [
     {
-      "title": "Cisco Systems (CSCO) Files Shelf Registration, Is The Stock Still Cheap?",
-      "summary": "Cisco Systems (CSCO) has put a small shelf registration in place, covering roughly 266,000 common shares tied to an employee stock ownership plan, giving investors a fresh data point on potential dilution and internal equity use. Cisco Systems’ share price has been on a strong run, with a 44.49% 1 month share price return and 72.24% year to date, while the 3 year total shareholder return of 182.07% points to momentum that has been building over a longer stretch. Spot 54 AI infrastructure...",
+      "title": "Is Cisco Systems (CSCO) Facing A Slower AI Data Center Buildout?",
+      "summary": "Cisco Systems (NasdaqGS:CSCO) CEO warned that AI data center projects face funding and timing risks from supply chain and financing pressures. Management highlighted that higher borrowing costs are affecting large customers' ability to commit to multi year AI infrastructure buildouts. The company flagged political pushback on power hungry data centers as an added obstacle for future AI capacity expansion plans. Cisco's warning on AI data center funding strain is important, but investors...",
       "publisher": "Simply Wall St.",
-      "published_utc": "2026-12-21T21:09:22Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-files-shelf-210922006.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-files-shelf-210922006.html",
+      "published_utc": "2026-12-22T17:09:48Z",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-facing-slower-170948769.html",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-facing-slower-170948769.html",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
     },
     {
-      "title": "Why Is SpaceX Worth 34 Times Paccar?",
-      "summary": "At Friday’s close SpaceX (SPCX) was worth $1.84 trillion on $32 billion of sales over the last 12 months, about 57 times sales and 34 times the value of truck maker Paccar, which sells about as much. Of four giants worth $500 billion or more that traded above 25 times sales, Cisco, Microsoft and Tesla fell 65% to 89%, while Nvidia grew into its price as its sales rose 14-fold. Analysts expect SpaceX’s sales to reach $165 billion in 2027 and $341 billion in 2028.",
-      "publisher": "Trefis",
-      "published_utc": "2026-12-21T19:50:06Z",
-      "url": "https://www.trefis.com/stock/spcx/articles/636975/why-is-spacex-worth-34-times-paccar/2026-12-21",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/why-spacex-worth-34-times-195006717.html",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/3f5e4f7c690a39d1b825a74902e6148d.jpg"
+      "title": "The AI Boom Could Put Cisco Back in the Spotlight",
+      "summary": "Cisco has surged more than 70% this year, yet one rival still commands a far richer multiple and another sits at a steep discount. Where the networking giant lands between them, and what could break the rally, decides whether the run has legs.",
+      "publisher": "24/7 Wall St.",
+      "published_utc": "2026-12-22T17:03:52Z",
+      "url": "https://247wallst.com/investing/2026/12/22/the-ai-boom-could-put-cisco-back-in-the-spotlight/",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/ai-boom-could-put-cisco-170352795.html",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/7584fd9b9c962aeaacac372014350aaa.jpg"
     },
     {
-      "title": "HPE vs. CSCO: Which AI Networking Stock Has an Edge Right Now?",
-      "summary": "Hewlett Packard Enterprise and Cisco Systems are gaining traction in AI networking. Which stock offers more upside?",
+      "title": "Cisco’s CFO Says He’s “Never Seen More Opportunity” in His 27 Years at the Company",
+      "summary": "Cisco's CFO has lived through the dot-com crash and the cloud boom, yet he points to five growth engines that go beyond hyperscalers. A stock up 72% this year and a warning from a former CEO complicate the story.",
+      "publisher": "24/7 Wall St.",
+      "published_utc": "2026-12-22T16:53:45Z",
+      "url": "https://247wallst.com/investing/2026/12/22/ciscos-cfo-says-hes-never-seen-more-opportunity-in-his-27-years-at-the-company/",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-cfo-says-never-seen-165345323.html",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/47329518a10f3406bdb9b35f5cc26fd7.jpg"
+    },
+    {
+      "title": "Jim Cramer’s Cheaper Way to Play the Cybersecurity Boom: Cisco and Arista Stock",
+      "summary": "Jim Cramer says two networking giants hide a cybersecurity bet inside every switch they sell. Before you chase them, check how much of the thesis the rally has already priced in, and where the numbers still don't add up.",
+      "publisher": "24/7 Wall St.",
+      "published_utc": "2026-12-22T15:23:45Z",
+      "url": "https://247wallst.com/investing/2026/12/22/jim-cramers-cheaper-way-to-play-the-cybersecurity-boom-cisco-and-arista-stock/",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-cheaper-way-play-152345804.html",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/2c38ba9cf95e8a29d4ce8025b517bc6b.jpg"
+    },
+    {
+      "title": "“Without the Network, Your GPUs Are Useless”: Cisco Is Up 11% in a Week to a New 52-Week High",
+      "summary": "Key TakeawaysCisco stock is up 11% in the past week to a new 52-week high, beating the Nasdaq 100, while its rival Arista Networks rose even more. Most of the week was a tech rebound, but Cisco also has its own story: it expects $9 billion of AI infrastructure revenue in fiscal 2027, and it’s in a campus network upgrade that Hewlett Packard Enterprise’s results also show.",
+      "publisher": "TIKR",
+      "published_utc": "2026-12-22T15:21:05Z",
+      "url": "https://www.tikr.com/blog/without-the-network-your-gpus-are-useless-cisco-is-up-11-in-a-week-to-a-new-52-week-high?ref=yahoofinance&tlnk=yf-261222-hcf5vvr6",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/without-network-gpus-useless-cisco-152105398.html",
+      "thumbnail": "https://media.zenfs.com/en/tikr_258/95aa583bf8dfd9323a87a1c2f0a3c588"
+    },
+    {
+      "title": "Extreme Networks and Lennar have been highlighted as Zacks Bull and Bear of the Day",
+      "summary": "EXTR, CRWD and CSCO offer growth opportunities from AI-driven networking and cybersecurity demand, while LEN faces mounting housing-market and margin pressures.",
       "publisher": "Zacks",
-      "published_utc": "2026-12-21T14:25:00Z",
-      "url": "https://finance.yahoo.com/technology/ai/articles/hpe-vs-csco-ai-networking-142500013.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/hpe-vs-csco-ai-networking-142500013.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/53d9a3fd304ab73d580828e5367313eb.jpg_up.jpg"
-    },
-    {
-      "title": "Cisco Stock Is Up 70% in 2026 and Just Passed Its Average Price Target",
-      "summary": "Cisco just hit a record close and blew past Wall Street's consensus target, but the rally came with no announcement behind it. One upcoming report will decide whether this peak finally differs from the dot-com one.",
-      "publisher": "24/7 Wall St.",
-      "published_utc": "2026-12-20T17:43:31Z",
-      "url": "https://247wallst.com/investing/2026/12/20/cisco-stock-is-up-70-in-2026-and-just-passed-its-average-price-target/",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-70-2026-just-174331439.html",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/9131f06bb62a81425dcbcbc7fab970dd.jpg"
-    },
-    {
-      "title": "IBM vs. Cisco: One Pays the Bigger Dividend, the Other Has Grown It 69% in 10 Years",
-      "summary": "Two Dow giants offer very different paychecks: one hands you more cash today, the other keeps raising the payout. For retirees who live on dividends, the better pick depends on risks that neither company advertises.",
-      "publisher": "24/7 Wall St.",
-      "published_utc": "2026-12-20T17:07:50Z",
-      "url": "https://247wallst.com/investing/2026/12/20/ibm-vs-cisco-one-pays-the-bigger-dividend-the-other-has-grown-it-69-in-10-years/",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/ibm-vs-cisco-one-pays-170750716.html",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/bb7063731612429f2ef033e276f2e0e1.jpg"
+      "published_utc": "2026-12-22T13:55:00Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/extreme-networks-lennar-highlighted-zacks-135500097.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/extreme-networks-lennar-highlighted-zacks-135500097.html",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/0c13229c146404a19f2947c78d13a2e1.jpg_up.jpg"
     }
   ]
 }
