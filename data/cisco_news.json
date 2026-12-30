@@ -1,71 +1,53 @@
 {
-  "generated_utc": "2026-12-29T04:38:20.704648Z",
+  "generated_utc": "2026-12-30T03:29:33.795250Z",
   "symbol": "CSCO",
   "company": "Cisco",
-  "article_count": 7,
+  "article_count": 5,
   "articles": [
     {
-      "title": "Top Analyst Reports for Apple, Visa & Cisco",
-      "summary": "Apple, Visa and Cisco benefit from AI innovation, digital payments and networking demand, despite rising costs and regulatory challenges.",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-28T20:25:00Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-apple-visa-202500132.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-apple-visa-202500132.html",
+      "title": "Cisco Stock Hits a Record as AI Sales Head Toward $9 Billion",
+      "summary": "Shares gain 1.70% while the hardware driving Cisco's growth leaves it with thinner margins on its products.",
+      "publisher": "GuruFocus.com",
+      "published_utc": "2026-12-29T20:10:26Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-ai-201026723.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-ai-201026723.html",
       "thumbnail": null
     },
     {
-      "title": "Micron & 2 Momentum Stocks With Explosive Upside Potential",
-      "summary": "Discover three top momentum stocks - Micron, Cisco and TD SYNNEX - identified using the Driehaus strategy and key Zacks screening criteria.",
+      "title": "Zacks.com featured highlights include Micron Technology, Cisco Systems and TD SYNNEX",
+      "summary": "MU, CSCO and SNX emerge as top momentum picks under the Driehaus strategy, backed by strong earnings growth prospects and impressive earnings surprises.",
       "publisher": "Zacks",
-      "published_utc": "2026-12-28T19:00:00Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-2-momentum-stocks-explosive-190000105.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/micron-2-momentum-stocks-explosive-190000105.html",
-      "thumbnail": null
+      "published_utc": "2026-12-29T13:37:00Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-micron-133700677.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-micron-133700677.html",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/77a053cf2d2dc44c2e658d9c7a167193.jpg_up.jpg"
     },
     {
-      "title": "3 Top-Ranked AI Networking Stocks to Buy in 2027",
-      "summary": "ANET, CSCO and HPE are poised to benefit from surging AI networking demand, high-speed Ethernet adoption and expanding data center infrastructure in 2027.",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-28T16:53:00Z",
-      "url": "https://finance.yahoo.com/technology/ai/articles/3-top-ranked-ai-networking-165300816.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/3-top-ranked-ai-networking-165300816.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/a7b7f4267739906a2dd4de5867c9ed46.jpg_up.jpg"
-    },
-    {
-      "title": "Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA?",
-      "summary": "CSCO's AI networking momentum accelerates on hyperscaler demand, Silicon One adoption and enterprise upgrades.",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-28T16:40:00Z",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ciscos-networking-growth-accelerates-beat-164000510.html",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/ciscos-networking-growth-accelerates-beat-164000510.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/75701a0cb7cb5c2a9a21e2ae671472f5.jpg_up.jpg"
-    },
-    {
-      "title": "Cisco Systems (CSCO)'s Technical Outlook is Bright After Key Golden Cross",
-      "summary": "Good things could be on the horizon when a stock experiences a golden cross event. How should investors react?",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-28T13:55:01Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-technical-outlook-135501280.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-technical-outlook-135501280.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/a41b81fe729c761f3f94f42ff348f70c.jpg_up.jpg"
-    },
-    {
-      "title": "Cisco Stock Rose 42%. Is It Dearer Than Nvidia?",
-      "summary": "Say you own Cisco, which makes the gear that connects computers. The stock rose 42% in a month. Nvidia, whose chips run AI, costs $142 a share, 41% below its high. So do you take the gift, buy more, or switch to Nvidia.",
+      "title": "Cisco Stock's Risk Is Hiding In Its Product Margin",
+      "summary": "The case for owning Cisco Systems stock usually starts with the AI networking gear it sells to the biggest cloud companies. That gear is mostly hardware, and hardware earns Cisco less. Its margin on the products it sells, the share of each sales dollar left after the cost of making them, fell three and a half percentage points from a year earlier in the quarter that ended in October. With the stock priced higher against its sales than at any quarter end in ten years, that slipping margin is the",
       "publisher": "Trefis",
-      "published_utc": "2026-12-28T12:56:29Z",
-      "url": "https://www.trefis.com/stock/csco/articles/638765/cisco-stock-rose-42-in-a-month-is-nvidia-stock-at-142-the-better-buy/2026-12-28",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-rose-42-dearer-125629299.html",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/d33fe2161bc175a9a9ebd77664cc20de.jpg"
+      "published_utc": "2026-12-29T13:00:19Z",
+      "url": "https://www.trefis.com/stock/csco/articles/639768/cisco-stock-s-risk-is-hiding-in-its-product-margin/2026-12-29",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stocks-risk-hiding-product-130019969.html",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/14704a35b54980a3e5a76660f6c36be3.jpg"
     },
     {
-      "title": "Cisco’s Next Big Move Could Catch Wall Street Off Guard",
-      "summary": "Cisco's stock has already blown past Wall Street's price target, and AI networking demand keeps accelerating. What would it take for the old internet plumber to keep climbing, and which catalysts matter most in 2027?",
-      "publisher": "24/7 Wall St.",
-      "published_utc": "2026-12-27T17:03:20Z",
-      "url": "https://247wallst.com/investing/2026/12/27/ciscos-next-big-move-could-catch-wall-street-off-guard/",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-next-big-move-could-170320744.html",
-      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/6a93cfaef9bcc04488340247eb32a710.jpg"
+      "title": "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International",
+      "summary": "AAPL, V and CSCO benefit from AI innovation, digital payments and networking demand, while XMAX and PPIH pursue business expansion opportunities.",
+      "publisher": "Zacks",
+      "published_utc": "2026-12-29T12:55:00Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-125500880.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-125500880.html",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/bd614b5b4cd86d012677e26365ef58e3.jpg_up.jpg"
+    },
+    {
+      "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
+      "summary": "Key TakeawaysCisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%.",
+      "publisher": "TIKR",
+      "published_utc": "2026-12-29T10:16:48Z",
+      "url": "https://www.tikr.com/blog/ai-agents-generate-up-to-450-more-traffic-than-humans-per-cisco-research-thats-great-news-for-cisco-and-arista?ref=yahoofinance&tlnk=yf-261229-vhh7pwjq",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/ai-agents-generate-450-more-101648743.html",
+      "thumbnail": "https://media.zenfs.com/en/tikr_258/6033817cfbf9fdbf6ece73180fcf345c"
     }
   ]
 }
