@@ -1,53 +1,89 @@
 {
-  "generated_utc": "2026-12-30T03:29:33.795250Z",
+  "generated_utc": "2026-12-31T03:41:17.088436Z",
   "symbol": "CSCO",
   "company": "Cisco",
-  "article_count": 5,
+  "article_count": 9,
   "articles": [
     {
-      "title": "Cisco Stock Hits a Record as AI Sales Head Toward $9 Billion",
-      "summary": "Shares gain 1.70% while the hardware driving Cisco's growth leaves it with thinner margins on its products.",
+      "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns",
+      "summary": "Cisco Systems (NasdaqGS:CSCO) is seeing stronger cybersecurity inquiries after a Google AI breach exposed sensitive model training data in December 2026. Enterprise clients are requesting combined networking and security reviews from Cisco that cover AI data centers and model access controls. Channel partners report fresh interest in Cisco zero trust and workload protection tools specifically for AI development and inference environments. The surge in cybersecurity demand for Cisco following...",
+      "publisher": "Simply Wall St.",
+      "published_utc": "2026-12-31T00:09:31Z",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html",
+      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html",
+      "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
+    },
+    {
+      "title": "Why Cisco Stock Bumped Higher Today",
+      "summary": "There were reports of major hacking incidents against Google and Anthropic.",
+      "publisher": "Motley Fool",
+      "published_utc": "2026-12-31T00:06:30Z",
+      "url": "https://www.fool.com/investing/2026/12/30/why-cisco-stock-bumped-higher-today/",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/why-cisco-stock-bumped-higher-000630131.html",
+      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/5985b937340970c85fc609afce8143e7.jpg"
+    },
+    {
+      "title": "You Haven't Missed Cisco, But The Bar Is High",
+      "summary": "If you have watched Cisco Systems stock this year, it probably feels like you missed it. The shares have returned about 27% over the past three months, dividends included, and on Tuesday they closed at their highest price of the past year. The business behind that run is real, but this price pays for Cisco to beat its own forecast, so its next report decides whether you are late.",
+      "publisher": "Trefis",
+      "published_utc": "2026-12-30T21:55:48Z",
+      "url": "https://www.trefis.com/stock/csco/articles/640297/you-haven-t-missed-cisco-but-the-bar-is-high/2026-12-30",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/havent-missed-cisco-bar-high-215548691.html",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/56c363bffa73f8b8cfa9cd71fae1de1c.jpg"
+    },
+    {
+      "title": "Cisco Systems (CSCO) Ascends While Market Falls: Some Facts to Note",
+      "summary": "In the most recent trading session, Cisco Systems (CSCO) closed at $137.38, indicating a +1.8% shift from the previous trading day.",
+      "publisher": "Zacks",
+      "published_utc": "2026-12-30T21:45:03Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-ascends-while-214503946.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-csco-ascends-while-214503946.html",
+      "thumbnail": "https://media.zenfs.com/en/zacks.com/03fca48475577988aa4e0db94f484b4e.jpg_up.jpg"
+    },
+    {
+      "title": "Cisco Stock Hits Record High – Is More Upside Ahead in 2027?",
+      "summary": "Cisco Systems (CSCO) stock rose 2% in Tuesday’s regular trading, hitting a new all-time high. The stock is up another 1.5% in premarket trading today. The gain came as cybersecurity stocks rallied after Alphabet (GOOGL) disclosed that an unauthorized party had obtained copies of code from two Gemini AI models. Heading into 2027, analysts have a Moderate Buy consensus on CSCO stock, with an average price target of $127.75. This implies 5.3% downside from its December 29 closing price of $134.95.",
+      "publisher": "TipRanks",
+      "published_utc": "2026-12-30T18:29:00Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-high-182900248.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-high-182900248.html",
+      "thumbnail": "https://media.zenfs.com/en/tipranks_452/f2cb5272ee721178e662c03c306a1e74.png_up.jpg"
+    },
+    {
+      "title": "Cisco Earns Top Dow Stock of 2026 Status, By Far",
+      "summary": "Cisco stock relied on a massive post-earnings pop and technical support in the fall",
+      "publisher": "Schaeffer's Investment Research",
+      "published_utc": "2026-12-30T18:07:32Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-earns-top-dow-stock-180732902.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-earns-top-dow-stock-180732902.html",
+      "thumbnail": "https://media.zenfs.com/en/schaeffers_investment_research_24/f8cdf78654fdcc6a45f98d48ad2a5644.jpg_up.jpg"
+    },
+    {
+      "title": "Cisco Systems Just Hit a New All-Time High. Is the Stock a Buy for 2027?",
+      "summary": "Is Cisco stock poised to keep surging after hitting a new valuation high?",
+      "publisher": "Motley Fool",
+      "published_utc": "2026-12-30T17:24:02Z",
+      "url": "https://www.fool.com/investing/2026/12/30/cisco-systems-just-hit-a-new-all-time-high-is-the-stock-a-buy-for-2027/",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-systems-just-hit-time-172402580.html",
+      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/58be1c8f303e2daccf8dd8c6c71c2b4f.jpg"
+    },
+    {
+      "title": "Cisco Stock Leads a Surprising Wall Street Shift for 2027",
+      "summary": "Cybersecurity and networking companies dominate Wall Street's momentum rankings.",
       "publisher": "GuruFocus.com",
-      "published_utc": "2026-12-29T20:10:26Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-ai-201026723.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-hits-record-ai-201026723.html",
+      "published_utc": "2026-12-30T15:32:32Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-leads-surprising-wall-153232546.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-leads-surprising-wall-153232546.html",
       "thumbnail": null
     },
     {
-      "title": "Zacks.com featured highlights include Micron Technology, Cisco Systems and TD SYNNEX",
-      "summary": "MU, CSCO and SNX emerge as top momentum picks under the Driehaus strategy, backed by strong earnings growth prospects and impressive earnings surprises.",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-29T13:37:00Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-micron-133700677.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-micron-133700677.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/77a053cf2d2dc44c2e658d9c7a167193.jpg_up.jpg"
-    },
-    {
-      "title": "Cisco Stock's Risk Is Hiding In Its Product Margin",
-      "summary": "The case for owning Cisco Systems stock usually starts with the AI networking gear it sells to the biggest cloud companies. That gear is mostly hardware, and hardware earns Cisco less. Its margin on the products it sells, the share of each sales dollar left after the cost of making them, fell three and a half percentage points from a year earlier in the quarter that ended in October. With the stock priced higher against its sales than at any quarter end in ten years, that slipping margin is the",
-      "publisher": "Trefis",
-      "published_utc": "2026-12-29T13:00:19Z",
-      "url": "https://www.trefis.com/stock/csco/articles/639768/cisco-stock-s-risk-is-hiding-in-its-product-margin/2026-12-29",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stocks-risk-hiding-product-130019969.html",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/14704a35b54980a3e5a76660f6c36be3.jpg"
-    },
-    {
-      "title": "The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International",
-      "summary": "AAPL, V and CSCO benefit from AI innovation, digital payments and networking demand, while XMAX and PPIH pursue business expansion opportunities.",
-      "publisher": "Zacks",
-      "published_utc": "2026-12-29T12:55:00Z",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-125500880.html",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-apple-125500880.html",
-      "thumbnail": "https://media.zenfs.com/en/zacks.com/bd614b5b4cd86d012677e26365ef58e3.jpg_up.jpg"
-    },
-    {
-      "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-      "summary": "Key TakeawaysCisco research found AI agents use up to 450% more network traffic than humans on the same task. Arista’s CFO says agent-driven networks run at 70% to 80% utilization, up from 30% to 40%.",
-      "publisher": "TIKR",
-      "published_utc": "2026-12-29T10:16:48Z",
-      "url": "https://www.tikr.com/blog/ai-agents-generate-up-to-450-more-traffic-than-humans-per-cisco-research-thats-great-news-for-cisco-and-arista?ref=yahoofinance&tlnk=yf-261229-vhh7pwjq",
-      "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/ai-agents-generate-450-more-101648743.html",
-      "thumbnail": "https://media.zenfs.com/en/tikr_258/6033817cfbf9fdbf6ece73180fcf345c"
+      "title": "Cisco Stock Finally Beat Its Dot-Com Peak… Sort Of",
+      "summary": "Cisco's share price has finally cleared its 2000 bubble high, yet two other yardsticks tell a humbler story. Buybacks, inflation, and a margin squeeze decide whether this comeback is real or just a trick of the numbers.",
+      "publisher": "24/7 Wall St.",
+      "published_utc": "2026-12-30T15:08:20Z",
+      "url": "https://247wallst.com/investing/2026/12/30/cisco-stock-finally-beat-its-dot-com-peak-sort-of/",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-stock-finally-beat-dot-150820818.html",
+      "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/7584fd9b9c962aeaacac372014350aaa.jpg"
     }
   ]
 }
