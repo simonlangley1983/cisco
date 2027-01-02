@@ -1,9 +1,27 @@
 {
-  "generated_utc": "2027-01-01T03:46:06.008589Z",
+  "generated_utc": "2027-01-02T03:24:22.903663Z",
   "symbol": "CSCO",
   "company": "Cisco",
   "article_count": 8,
   "articles": [
+    {
+      "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+      "summary": "Investing.com -- Wall Street’s Dow Jones Industrial Average on Thursday closed out 2026 with its smallest annual gain since 1994, climbing 3%. The return was a modest performance after three straight years of double-digit percentage gains.",
+      "publisher": "Investing.com",
+      "published_utc": "2027-01-01T18:24:10Z",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cisco-best-performing-dow-30-182410410.html",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/cisco-best-performing-dow-30-182410410.html",
+      "thumbnail": null
+    },
+    {
+      "title": "Nvidia Or Anthropic? Being Right Can Still Cost You",
+      "summary": "You believe in AI and want shares of Nvidia or Claude's maker, Anthropic. In 2000, people believed in the internet and bought Cisco at its peak. They were right. More than 12 years later, their shares were still down 80.",
+      "publisher": "Trefis",
+      "published_utc": "2027-01-01T13:31:45Z",
+      "url": "https://www.trefis.com/stock/nvda/articles/638798/nvidia-or-anthropic-being-right-can-still-cost-you/2027-01-01",
+      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-anthropic-being-still-cost-133145431.html",
+      "thumbnail": "https://media.zenfs.com/en/trefis_142/195d3e8d4e587b5a55267370523c3268.jpg"
+    },
     {
       "title": "Arista Is Up 74% in 2026 at Record Highs: Take Profits, or Buy More?",
       "summary": "Key TakeawaysArista Networks is up 74. 2% in 2026 near record highs, though Cisco did even better at 80.",
@@ -11,7 +29,7 @@
       "published_utc": "2026-12-31T18:36:36Z",
       "url": "https://www.tikr.com/blog/arista-is-up-74-in-2026-at-record-highs-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261231-pc9mqv48",
       "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/arista-74-2026-record-highs-183636433.html",
-      "thumbnail": "https://media.zenfs.com/en/tikr_258/2a9d9f237bfc2aa1fb0a80aa7f934be8"
+      "thumbnail": "https://media.zenfs.com/en/tikr_258/0db4a50695fb83c35f8edbf625e023c9"
     },
     {
       "title": "Best Momentum Stocks to Buy for December 31st",
@@ -57,24 +75,6 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html",
       "yahoo_url": "https://finance.yahoo.com/technology/ai/articles/cisco-systems-csco-sees-fresh-000931989.html",
       "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/1c255d20731295daa30f844fecdb8657.jpg"
-    },
-    {
-      "title": "Why Cisco Stock Bumped Higher Today",
-      "summary": "There were reports of major hacking incidents against Google and Anthropic.",
-      "publisher": "Motley Fool",
-      "published_utc": "2026-12-31T00:06:30Z",
-      "url": "https://www.fool.com/investing/2026/12/30/why-cisco-stock-bumped-higher-today/",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/why-cisco-stock-bumped-higher-000630131.html",
-      "thumbnail": "https://media.zenfs.com/en/motleyfool.com/5985b937340970c85fc609afce8143e7.jpg"
-    },
-    {
-      "title": "You Haven't Missed Cisco, But The Bar Is High",
-      "summary": "If you have watched Cisco Systems stock this year, it probably feels like you missed it. The shares have returned about 27% over the past three months, dividends included, and on Tuesday they closed at their highest price of the past year. The business behind that run is real, but this price pays for Cisco to beat its own forecast, so its next report decides whether you are late.",
-      "publisher": "Trefis",
-      "published_utc": "2026-12-30T21:55:48Z",
-      "url": "https://www.trefis.com/stock/csco/articles/640297/you-haven-t-missed-cisco-but-the-bar-is-high/2026-12-30",
-      "yahoo_url": "https://finance.yahoo.com/markets/stocks/articles/havent-missed-cisco-bar-high-215548691.html",
-      "thumbnail": "https://media.zenfs.com/en/trefis_142/56c363bffa73f8b8cfa9cd71fae1de1c.jpg"
     }
   ]
 }
